@@ -132,7 +132,7 @@ These show what the dashboard can reveal. The patterns were built into the simul
 - The simulation is simpler than a real company: hiring follows a fixed plan, so month-end headcount rises almost in a straight line; every offer is accepted, so offers equal hires; and unsuccessful applications exist only around successful hires, so the last weeks of 2026 show very few applications.
 - Page 6 rates are for the selected period and are not annualised. With no year selected they cover 22 months.
 - The smallest separation types on page 6 need a scroll.
-- Slicers, the KPI switch, both drill-throughs and the back buttons were exercised in Power BI Desktop 2.161 by an automated script. The `.pbix` file has not been saved, and the report has not been published to the Power BI service.
+- Slicers, the KPI switch, both drill-throughs and the back buttons were exercised in Power BI Desktop 2.161 by an automated script. The owner has also checked the loaded report by hand. A `.pbix` file is not included, and the report has not been published to the Power BI service.
 
 ## Project ownership
 Owner and maintainer: Mohammed Sharmeel
