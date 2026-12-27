@@ -10,7 +10,7 @@
     "tabOrder": 11
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "barChart",
     "drillFilterOtherVisuals": true,
     "query": {
       "queryState": {
@@ -29,6 +29,7 @@
               },
               "queryRef": "Real_Separation.separation_category",
               "nativeQueryRef": "separation_category",
+              "displayName": "Separation category",
               "active": true
             }
           ]
@@ -48,6 +49,7 @@
               },
               "queryRef": "Real_Separation.exit_group",
               "nativeQueryRef": "exit_group",
+              "displayName": "Exit group",
               "active": true
             }
           ]
@@ -89,6 +91,35 @@
         ]
       }
     },
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "preferredCategoryWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
+            },
+            "maxMarginFactor": {
+              "expr": {
+                "Literal": {
+                  "Value": "45L"
+                }
+              }
+            },
+            "innerPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "10L"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "visualContainerObjects": {
       "title": [
         {
@@ -103,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Separation types'"
+                  "Value": "'Separation types (stacked)'"
                 }
               }
             }

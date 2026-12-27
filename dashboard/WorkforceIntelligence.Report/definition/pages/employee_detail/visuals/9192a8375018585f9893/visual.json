@@ -28,7 +28,8 @@
                 }
               },
               "queryRef": "Dim_Employee.employee_id",
-              "nativeQueryRef": "employee_id"
+              "nativeQueryRef": "employee_id",
+              "displayName": "Employee ID"
             },
             {
               "field": {
@@ -42,7 +43,8 @@
                 }
               },
               "queryRef": "Dim_Employee.department",
-              "nativeQueryRef": "department"
+              "nativeQueryRef": "department",
+              "displayName": "Department"
             },
             {
               "field": {
@@ -56,7 +58,8 @@
                 }
               },
               "queryRef": "Dim_Employee.location",
-              "nativeQueryRef": "location"
+              "nativeQueryRef": "location",
+              "displayName": "Location"
             },
             {
               "field": {
@@ -70,7 +73,8 @@
                 }
               },
               "queryRef": "Dim_Employee.gender",
-              "nativeQueryRef": "gender"
+              "nativeQueryRef": "gender",
+              "displayName": "Gender"
             },
             {
               "field": {
@@ -84,7 +88,8 @@
                 }
               },
               "queryRef": "Dim_Employee.age",
-              "nativeQueryRef": "age"
+              "nativeQueryRef": "age",
+              "displayName": "Age"
             },
             {
               "field": {
@@ -98,7 +103,8 @@
                 }
               },
               "queryRef": "Dim_Employee.hire_date",
-              "nativeQueryRef": "hire_date"
+              "nativeQueryRef": "hire_date",
+              "displayName": "Hire date"
             },
             {
               "field": {
@@ -112,7 +118,8 @@
                 }
               },
               "queryRef": "Dim_Employee.status",
-              "nativeQueryRef": "status"
+              "nativeQueryRef": "status",
+              "displayName": "Status"
             },
             {
               "field": {
@@ -126,7 +133,8 @@
                 }
               },
               "queryRef": "Dim_Employee.exit_date",
-              "nativeQueryRef": "exit_date"
+              "nativeQueryRef": "exit_date",
+              "displayName": "Exit date"
             },
             {
               "field": {
@@ -140,7 +148,8 @@
                 }
               },
               "queryRef": "Dim_Employee.exit_reason",
-              "nativeQueryRef": "exit_reason"
+              "nativeQueryRef": "exit_reason",
+              "displayName": "Exit reason"
             }
           ]
         }

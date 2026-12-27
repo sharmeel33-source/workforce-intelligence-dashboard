@@ -28,7 +28,8 @@
                 }
               },
               "queryRef": "Real_Headcount.service_band",
-              "nativeQueryRef": "service_band"
+              "nativeQueryRef": "service_band",
+              "displayName": "Length of service"
             },
             {
               "field": {

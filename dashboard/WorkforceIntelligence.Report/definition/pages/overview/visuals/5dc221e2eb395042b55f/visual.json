@@ -3,10 +3,10 @@
   "name": "5dc221e2eb395042b55f",
   "position": {
     "x": 16,
-    "y": 520,
+    "y": 468,
     "z": 12,
     "width": 611,
-    "height": 188,
+    "height": 244,
     "tabOrder": 12
   },
   "visual": {
@@ -29,6 +29,7 @@
               },
               "queryRef": "Dim_Department.department",
               "nativeQueryRef": "department",
+              "displayName": "Department",
               "active": true
             }
           ]

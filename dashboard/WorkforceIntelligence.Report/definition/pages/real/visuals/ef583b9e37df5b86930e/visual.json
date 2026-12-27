@@ -29,6 +29,7 @@
               },
               "queryRef": "Real_Month.month_label",
               "nativeQueryRef": "month_label",
+              "displayName": "Month label",
               "active": true
             }
           ]

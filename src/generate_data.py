@@ -124,6 +124,11 @@ def simulate(seed: int = SEED) -> dict[str, pd.DataFrame]:
             hired = month_start + timedelta(days=int(rng.integers(0, month_end.day)))
             people.append(new_employee(rng, len(people) + 1, hired))
 
+    # Age is drawn independently of the hire date, so make sure nobody joined before 18.
+    # Applied after the simulation: hires, exits and every other field are unaffected.
+    for p in people:
+        p["age"] = max(p["age"], int((months[-1] - p["hire_date"]).days / 365.25) + 19)
+
     return {
         "employees": pd.DataFrame(people),
         "recruitment": simulate_recruitment(rng, people),

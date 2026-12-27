@@ -29,6 +29,7 @@
               },
               "queryRef": "Real_Month.year",
               "nativeQueryRef": "year",
+              "displayName": "Year",
               "active": true
             }
           ]

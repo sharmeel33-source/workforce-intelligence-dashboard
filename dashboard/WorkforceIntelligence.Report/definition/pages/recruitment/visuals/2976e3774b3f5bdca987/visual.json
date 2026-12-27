@@ -28,7 +28,8 @@
                 }
               },
               "queryRef": "Fact_Application.source",
-              "nativeQueryRef": "source"
+              "nativeQueryRef": "source",
+              "displayName": "Source"
             },
             {
               "field": {

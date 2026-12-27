@@ -29,6 +29,7 @@
               },
               "queryRef": "Dim_Employee.age_band",
               "nativeQueryRef": "age_band",
+              "displayName": "Age band",
               "active": true
             }
           ]
@@ -48,6 +49,7 @@
               },
               "queryRef": "Dim_Employee.gender",
               "nativeQueryRef": "gender",
+              "displayName": "Gender",
               "active": true
             }
           ]

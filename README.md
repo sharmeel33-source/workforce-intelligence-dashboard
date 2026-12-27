@@ -101,4 +101,7 @@ To re-download the real data (about 2 GB of raw files, kept out of Git): `.venv\
 - Some pay and location values are redacted.
 - The OPM headcount for SBA differs from the "nearly 6,500" in the SBA release; neither source read explains the difference.
 - Change in headcount does not exactly equal hires minus separations, because actions are reported late.
-- Drill-through by right-click, slicer interaction and the back button have not been tested by hand.
+- The simulation is simpler than a real company: hiring follows a fixed plan, so month-end headcount rises almost in a straight line; every offer is accepted, so offers equal hires; and unsuccessful applications exist only around successful hires, so the last weeks of 2026 show very few applications.
+- Page 6 rates are for the selected period and are not annualised. With no year selected they cover 22 months.
+- The smallest separation types on page 6 need a scroll.
+- Slicers, the KPI switch, both drill-throughs and the back buttons were exercised in Power BI Desktop 2.161 by an automated script. The `.pbix` file has not been saved, and the report has not been published to the Power BI service.

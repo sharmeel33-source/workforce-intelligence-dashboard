@@ -113,11 +113,11 @@ tenure_band  avg_headcount  exits  attrition_pct
 
 ```
 age_band  avg_headcount  exits  attrition_pct
-   25-34          784.3    149          19.00
+   25-34          850.1    162          19.06
    35-44          691.4    110          15.91
    45-54          199.1     29          14.57
      55+           13.5      1           7.41
-Under 25          280.0     48          17.14
+Under 25          214.3     35          16.34
  Unknown            4.3      2          46.15
 ```
 
@@ -207,11 +207,11 @@ Customer Support      287        3.19            97.4                14.0 At or 
 
 ```
 age_band  headcount  female  male  non_binary  not_recorded
-   25-34        797     365   413          13             6
+   25-34        857     396   442          13             6
    35-44        705     305   378          10            12
    45-54        206     108    93           3             2
      55+         15       7     8           0             0
-Under 25        285     131   147           2             5
+Under 25        225     100   118           2             5
  Unknown          4       1     3           0             0
 ```
 

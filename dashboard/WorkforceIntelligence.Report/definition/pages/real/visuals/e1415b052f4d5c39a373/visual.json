@@ -29,6 +29,7 @@
               },
               "queryRef": "Real_Headcount.age_bracket",
               "nativeQueryRef": "age_bracket",
+              "displayName": "Age bracket",
               "active": true
             }
           ]

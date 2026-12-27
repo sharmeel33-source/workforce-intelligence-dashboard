@@ -29,6 +29,7 @@
               },
               "queryRef": "Dim_Date.YearMonth",
               "nativeQueryRef": "YearMonth",
+              "displayName": "YearMonth",
               "active": true
             }
           ]
@@ -98,7 +99,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Applications and hires by month'"
+                  "Value": "'Applications and hires by month (late 2026 incomplete)'"
                 }
               }
             }

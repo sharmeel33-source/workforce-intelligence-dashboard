@@ -28,7 +28,8 @@
                 }
               },
               "queryRef": "Dim_Employee.employee_id",
-              "nativeQueryRef": "employee_id"
+              "nativeQueryRef": "employee_id",
+              "displayName": "Employee ID"
             },
             {
               "field": {
@@ -42,7 +43,8 @@
                 }
               },
               "queryRef": "Dim_Employee.location",
-              "nativeQueryRef": "location"
+              "nativeQueryRef": "location",
+              "displayName": "Location"
             },
             {
               "field": {
@@ -56,7 +58,8 @@
                 }
               },
               "queryRef": "Dim_Employee.hire_date",
-              "nativeQueryRef": "hire_date"
+              "nativeQueryRef": "hire_date",
+              "displayName": "Hire date"
             },
             {
               "field": {
@@ -70,7 +73,8 @@
                 }
               },
               "queryRef": "Dim_Employee.status",
-              "nativeQueryRef": "status"
+              "nativeQueryRef": "status",
+              "displayName": "Status"
             },
             {
               "field": {
@@ -84,7 +88,8 @@
                 }
               },
               "queryRef": "Dim_Employee.exit_reason",
-              "nativeQueryRef": "exit_reason"
+              "nativeQueryRef": "exit_reason",
+              "displayName": "Exit reason"
             },
             {
               "field": {
@@ -94,14 +99,45 @@
                       "Entity": "_Measures"
                     }
                   },
-                  "Property": "Headcount"
+                  "Property": "Exits"
                 }
               },
-              "queryRef": "_Measures.Headcount",
-              "nativeQueryRef": "Headcount"
+              "queryRef": "_Measures.Exits",
+              "nativeQueryRef": "Exits"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Month-ends Employed"
+                }
+              },
+              "queryRef": "_Measures.Month-ends Employed",
+              "nativeQueryRef": "Month-ends Employed"
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Measures"
+                  }
+                },
+                "Property": "Exits"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
       }
     },
     "visualContainerObjects": {
@@ -118,7 +154,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Employees (right-click a row to drill through)'"
+                  "Value": "'Everyone employed in the period, leavers first (right-click to drill through)'"
                 }
               }
             }

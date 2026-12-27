@@ -291,7 +291,7 @@ measure 'Selected KPI' =
 
 **What it does:** Returns whichever KPI the slicer picks.
 
-**Why this way:** One chart answers five questions.
+**Why this way:** One chart answers five questions. A dynamic format string shows attrition as a percentage and the others as numbers.
 
 **Sample result:** Headcount is the default.
 

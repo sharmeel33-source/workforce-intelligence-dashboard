@@ -29,6 +29,7 @@
               },
               "queryRef": "Fact_Exit.exit_reason",
               "nativeQueryRef": "exit_reason",
+              "displayName": "Exit reason",
               "active": true
             }
           ]

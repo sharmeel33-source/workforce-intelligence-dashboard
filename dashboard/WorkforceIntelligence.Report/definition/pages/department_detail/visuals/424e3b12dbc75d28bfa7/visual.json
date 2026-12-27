@@ -29,6 +29,7 @@
               },
               "queryRef": "Dim_Date.YearMonth",
               "nativeQueryRef": "YearMonth",
+              "displayName": "YearMonth",
               "active": true
             }
           ]
@@ -84,7 +85,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Exits, running total'"
+                  "Value": "'Exits, running total since Jan 2023'"
                 }
               }
             }

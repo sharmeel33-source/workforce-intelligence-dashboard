@@ -29,6 +29,7 @@
               },
               "queryRef": "Dim_TenureBand.tenure_band",
               "nativeQueryRef": "tenure_band",
+              "displayName": "Tenure band",
               "active": true
             }
           ]

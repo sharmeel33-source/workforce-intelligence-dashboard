@@ -28,7 +28,8 @@
                 }
               },
               "queryRef": "Dim_Department.department",
-              "nativeQueryRef": "department"
+              "nativeQueryRef": "department",
+              "displayName": "Department"
             },
             {
               "field": {

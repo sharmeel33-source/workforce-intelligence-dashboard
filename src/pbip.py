@@ -56,9 +56,12 @@ def table_tmdl(table: Table) -> str:
             out += [f"\tmeasure {quote(name)} =", _block(body, 3)]
         else:
             out.append(f"\tmeasure {quote(name)} = {body.strip()}")
-        if FORMATS.get(fmt):
+        dynamic = fmt.startswith("=")   # a DAX expression that picks the format at run time
+        if not dynamic and FORMATS.get(fmt):
             out.append(f"\t\tformatString: {FORMATS[fmt]}")
         out.append(f"\t\tdisplayFolder: {folder}")
+        if dynamic:                     # a child object, so it must follow the measure's properties
+            out += ["", f"\t\tformatStringDefinition = {fmt[1:]}"]
     for column in table.columns:
         name, kind = column[0], column[1]
         out += ["", f"\tcolumn {quote(name)}", f"\t\tdataType: {TYPES[kind][0]}"]
@@ -95,7 +98,7 @@ def write_model(folder: Path, name: str, tables: list[Table], relationships: lis
     save(folder / "definition.pbism", json.dumps(
         {"$schema": SCHEMA + "item/semanticModel/definitionProperties/1.0.0/schema.json",
          "version": "4.2", "settings": {}}, indent=2))
-    save(definition / "database.tmdl", f"database {quote(name)}\n\tcompatibilityLevel: 1600\n")
+    save(definition / "database.tmdl", f"database {quote(name)}\n\tcompatibilityLevel: 1601\n")
     model = ["model Model", "\tculture: en-US", "\tdefaultPowerBIDataSourceVersion: powerBI_V3",
              "\tsourceQueryCulture: en-US",
              # local project files only: lets Power Query merge them without privacy prompts
@@ -143,12 +146,22 @@ def msr(name: str, table: str = "_Measures") -> dict:
     return {"Measure": {"Expression": {"SourceRef": {"Entity": table}}, "Property": name}}
 
 
+LABELS = {"employee_id": "Employee ID", "increment_pct": "Increase %", "target_achievement_pct": "Target met %",
+          "KPI": "KPI", "service_band": "Length of service"}
+
+
+def label(column: str) -> str:
+    """'hire_date' -> 'Hire date' (what a reader sees instead of the column name)."""
+    return LABELS.get(column, column.replace("_", " ")[:1].upper() + column.replace("_", " ")[1:])
+
+
 def _projection(spec: str, mark_active: bool = True) -> dict:
     """'[Measure]' or 'Table.column' -> PBIR projection."""
     if spec.startswith("["):
         name = spec.strip("[]")
         return {"field": msr(name), "queryRef": f"_Measures.{name}", "nativeQueryRef": name}
-    projection = {"field": col(spec), "queryRef": spec, "nativeQueryRef": spec.split(".", 1)[1]}
+    name = spec.split(".", 1)[1]
+    projection = {"field": col(spec), "queryRef": spec, "nativeQueryRef": name, "displayName": label(name)}
     if mark_active:          # in tables, marking some fields active hides the others
         projection["active"] = True
     return projection
@@ -203,10 +216,13 @@ def card(pos: tuple, measure: str, title: str) -> Visual:
                   objects={"categoryLabels": [{"properties": {"show": _lit("false")}}]})
 
 
-def slicer(pos: tuple, column: str, title: str, sync: str | None = None, selected: str | None = None) -> Visual:
+def slicer(pos: tuple, column: str, title: str, sync: str | None = None, selected: str | None = None,
+           single: bool = False) -> Visual:
     """Dropdown slicer; `selected` is a PBIR literal such as 2026L or 'Sales'."""
     objects: dict = {"data": [{"properties": {"mode": _str("Dropdown")}}],
                      "header": [{"properties": {"show": _lit("false")}}]}
+    if single:
+        objects["selection"] = [{"properties": {"strictSingleSelect": _lit("true")}}]
     if selected:
         table, column_name = column.split(".", 1)
         condition = {"In": {"Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": "s"}},
@@ -224,6 +240,7 @@ class Page:
     title: str
     visuals: list
     drill_field: str | None = None  # 'Table.column' makes this a hidden drill-through page
+    keep_filters: bool = True       # False: show all history, ignoring the source page's filters
 
 
 def write_report(folder: Path, model_name: str, pages: list[Page], theme: dict) -> None:
@@ -264,6 +281,8 @@ def write_report(folder: Path, model_name: str, pages: list[Page], theme: dict) 
                                                  "type": "Categorical", "howCreated": "Drillthrough"}]}
             data["pageBinding"] = {"name": f"{page.name}_binding", "type": "Drillthrough",
                                    "parameters": [{"name": f"{page.name}_param", "boundFilter": filter_name}]}
+            if not page.keep_filters:
+                data["pageBinding"]["acceptsFilterContext"] = "None"
         save(base / "page.json", data)
         for index, item in enumerate(page.visuals):
             x, y, w, h = item["pos"]

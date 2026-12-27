@@ -6,7 +6,7 @@
     "y": 184,
     "z": 10,
     "width": 406,
-    "height": 250,
+    "height": 204,
     "tabOrder": 10
   },
   "visual": {
@@ -29,6 +29,7 @@
               },
               "queryRef": "Dim_Employee.gender",
               "nativeQueryRef": "gender",
+              "displayName": "Gender",
               "active": true
             }
           ]

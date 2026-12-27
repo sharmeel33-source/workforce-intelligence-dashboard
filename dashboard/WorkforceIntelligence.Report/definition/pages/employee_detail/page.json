@@ -33,6 +33,7 @@
         "name": "employee_detail_param",
         "boundFilter": "employee_detail_drill"
       }
-    ]
+    ],
+    "acceptsFilterContext": "None"
   }
 }

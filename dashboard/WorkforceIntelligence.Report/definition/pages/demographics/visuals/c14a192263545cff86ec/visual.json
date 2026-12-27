@@ -29,6 +29,7 @@
               },
               "queryRef": "Dim_Date.Year",
               "nativeQueryRef": "Year",
+              "displayName": "Year",
               "active": true
             }
           ]

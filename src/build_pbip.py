@@ -312,6 +312,8 @@ RETURN
         ("Average Increment %", "DIVIDE(CALCULATE(AVERAGE(Fact_Salary[increment_pct]), Fact_Salary[increment_pct] > 0), 100)",
          "pct", w, "Mean April pay rise."),
         ("Exits", "COUNTROWS(Fact_Exit)", "int", a, "Employees who left in the period."),
+        ("Month-ends Employed", "COUNTROWS(Fact_Headcount)", "int", w,
+         "Month-end snapshots in which the person was employed; lists everyone present in a period, leavers included."),
         ("Voluntary Exits", 'CALCULATE([Exits], Fact_Exit[exit_type] = "Voluntary")', "int", a, "Resignations and retirements."),
         ("Attrition Rate", "DIVIDE([Exits], [Average Headcount])", "pct", a,
          "Exits divided by average headcount for the selected period (not annualised)."),
@@ -350,7 +352,8 @@ RETURN
                 "New Hires", [New Hires],
                 "Exits", [Exits],
                 "Attrition Rate", [Attrition Rate],
-                "Average Salary", [Average Salary])''', "dec", w, "KPI chosen in the slicer."),
+                "Average Salary", [Average Salary])''',
+         '=SWITCH(SELECTEDVALUE(KPI_Selector[KPI]), "Attrition Rate", "0.0%", "#,0")', w, "KPI chosen in the slicer."),
         ("Selected KPI Title", 'SELECTEDVALUE(KPI_Selector[KPI], "Headcount") & " by department"', "text", w, "Chart caption."),
         ("Applications", "COUNTROWS(Fact_Application)", "int", r, "Applications received in the period."),
         ("Interviews", "CALCULATE([Applications], NOT ISBLANK(Fact_Application[interview_date]))", "int", r, "Applications that reached interview."),
@@ -457,14 +460,14 @@ def pages() -> list[Page]:
         ("Headcount", "Headcount (period end)"), ("New Hires", "New hires"), ("Exits", "Exits"),
         ("Attrition Rate 12M", "Attrition rate (12 months)"), ("Average Salary", "Average salary (USD)"),
         ("Female %", "Female share")]) + [
-        visual("lineChart", (left, 184, 827, 250), {"Category": ["Dim_Date.YearMonth"], "Y": ["[Headcount]"]},
+        visual("lineChart", (left, 184, 827, 204), {"Category": ["Dim_Date.YearMonth"], "Y": ["[Headcount]"]},
                "Headcount at each month-end", sort=("Dim_Date.YearMonth", "Ascending")),
-        visual("donutChart", (right, 184, w3, 250), {"Category": ["Dim_Employee.gender"], "Y": ["[Headcount]"]},
+        visual("donutChart", (right, 184, w3, 204), {"Category": ["Dim_Employee.gender"], "Y": ["[Headcount]"]},
                "Gender distribution"),
-        slicer((left, 444, 200, 72), "KPI_Selector.KPI", "Choose a KPI"),
-        visual("clusteredBarChart", (left, 520, 611, 188), {"Category": ["Dim_Department.department"],
+        slicer((left, 396, 220, 66), "KPI_Selector.KPI", "Choose a KPI", selected="'Headcount'", single=True),
+        visual("clusteredBarChart", (left, 468, 611, 244), {"Category": ["Dim_Department.department"],
                "Y": ["[Selected KPI]"]}, "Selected KPI by department", sort=("[Selected KPI]", "Descending")),
-        visual("tableEx", (640, 446, 624, 262), {"Values": ["Dim_Date.Month", "[Headcount]", "[Headcount PY]",
+        visual("tableEx", (640, 396, 624, 316), {"Values": ["Dim_Date.Month", "[Headcount]", "[Headcount PY]",
                "[Headcount YoY %]", "[New Hires]", "[New Hires PY]"]}, "Compared with the same month last year")])
 
     attrition = Page("attrition", "2 Attrition Analysis", header("Attrition Analysis") + card_row([
@@ -499,7 +502,7 @@ def pages() -> list[Page]:
         visual("clusteredBarChart", (right, 184, w3, 256), {"Category": ["Fact_Application.source"],
                "Y": ["[Avg Days to Hire]"]}, "Days to hire by source", sort=("[Avg Days to Hire]", "Ascending")),
         visual("lineChart", (left, 452, 617, 256), {"Category": ["Dim_Date.YearMonth"],
-               "Y": ["[Applications]", "[Hires by Start Date]"]}, "Applications and hires by month",
+               "Y": ["[Applications]", "[Hires by Start Date]"]}, "Applications and hires by month (late 2026 incomplete)",
                sort=("Dim_Date.YearMonth", "Ascending")),
         visual("tableEx", (647, 452, 617, 256), {"Values": ["Fact_Application.source", "[Applications]",
                "[Interviews]", "[Hired Applicants]", "[Interview to Hire %]", "[Avg Days to Hire]"]},
@@ -543,14 +546,19 @@ def pages() -> list[Page]:
         text((16, 44, 1060, 52), note, 9, False, "#8A3B12")] + card_row([
         ("Real Headcount", "Headcount (latest month)"), ("Real Hires", "Hires and transfers in"),
         ("Real Deferred Resignations", "Deferred resignations"), ("Real Other Separations", "Other separations"),
-        ("Real Rate Excl Deferred", "Rate, excl. deferred"), ("Real Pay Not Published %", "Pay not published")], 98) + [
+        ("Real Rate Excl Deferred", "Excl. deferred, period rate"), ("Real Pay Not Published %", "Pay not published")], 98) + [
         visual("clusteredColumnChart", (left, 204, 617, 248), {"Category": ["Real_Month.month_label"],
                "Y": ["[Real Deferred Resignations]", "[Real Other Separations]", "[Real Hires]"]},
-               "Monthly exits (deferred shown separately) and hires", sort=("Real_Month.month_label", "Ascending")),
+               "Monthly exits (deferred shown separately) and hires", sort=("Real_Month.month_label", "Ascending"),
+               objects={"valueAxis": [{"properties": {"labelDisplayUnits": {"expr": {"Literal": {"Value": "1D"}}}}}]}),
         visual("lineChart", (647, 204, 617, 248), {"Category": ["Real_Month.month_label"], "Y": ["[Real Headcount]"]},
                "Headcount by month (Dec 2024 = opening)", sort=("Real_Month.month_label", "Ascending")),
-        visual("clusteredBarChart", (left, 460, 617, 248), {"Category": ["Real_Separation.separation_category"],
-               "Series": ["Real_Separation.exit_group"], "Y": ["[Real Separations]"]}, "Separation types",
+        visual("barChart", (left, 460, 617, 248), {"Category": ["Real_Separation.separation_category"],
+               "Series": ["Real_Separation.exit_group"], "Y": ["[Real Separations]"]}, "Separation types (stacked)",
+               objects={"categoryAxis": [{"properties": {
+                   "preferredCategoryWidth": {"expr": {"Literal": {"Value": "20D"}}},
+                   "maxMarginFactor": {"expr": {"Literal": {"Value": "45L"}}},
+                   "innerPadding": {"expr": {"Literal": {"Value": "10L"}}}}}]},
                sort=("[Real Separations]", "Descending")),
         visual("clusteredColumnChart", (647, 460, 300, 248), {"Category": ["Real_Headcount.age_bracket"],
                "Y": ["[Real Headcount]"]}, "Age (latest month)", sort=("Real_Headcount.age_bracket", "Ascending")),
@@ -570,17 +578,18 @@ def pages() -> list[Page]:
                "Fact_Salary.annual_salary", "Fact_Salary.increment_pct"]}, "Salary history"),
         visual("tableEx", (647, 232, 617, 476), {"Values": ["Fact_Performance.review_date", "Fact_Performance.rating",
                "Fact_Performance.target_achievement_pct", "Fact_Performance.training_hours"]}, "Reviews")],
-        drill_field="Dim_Employee.employee_id")
+        drill_field="Dim_Employee.employee_id", keep_filters=False)
 
     department = Page("department_detail", "Department Detail", [
         back(), text((64, 8, 700, 44), "SYNTHETIC DATA  |  Department detail (drill-through)", 18)] + card_row([
         ("Headcount", "Headcount"), ("Exits", "Exits"), ("Attrition Rate", "Attrition rate"),
         ("Company Attrition Rate", "Company rate"), ("Average Rating", "Average rating")], 64) + [
         visual("lineChart", (16, 172, 1248, 220), {"Category": ["Dim_Date.YearMonth"], "Y": ["[Exits Running Total]"]},
-               "Exits, running total", sort=("Dim_Date.YearMonth", "Ascending")),
+               "Exits, running total since Jan 2023", sort=("Dim_Date.YearMonth", "Ascending")),
         visual("tableEx", (16, 404, 1248, 304), {"Values": ["Dim_Employee.employee_id", "Dim_Employee.location",
-               "Dim_Employee.hire_date", "Dim_Employee.status", "Dim_Employee.exit_reason", "[Headcount]"]},
-               "Employees (right-click a row to drill through)")],
+               "Dim_Employee.hire_date", "Dim_Employee.status", "Dim_Employee.exit_reason", "[Exits]",
+               "[Month-ends Employed]"]}, "Everyone employed in the period, leavers first (right-click to drill through)",
+               sort=("[Exits]", "Descending"))],
         drill_field="Dim_Department.department")
 
     return [overview, attrition, recruitment, performance, demographics, real, employee, department]

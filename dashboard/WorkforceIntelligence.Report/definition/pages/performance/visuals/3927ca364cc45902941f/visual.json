@@ -29,6 +29,7 @@
               },
               "queryRef": "Dim_Date.YearMonth",
               "nativeQueryRef": "YearMonth",
+              "displayName": "YearMonth",
               "active": true
             }
           ]

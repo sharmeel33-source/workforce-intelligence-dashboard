@@ -63,7 +63,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Rate, excl. deferred'"
+                  "Value": "'Excl. deferred, period rate'"
                 }
               }
             }

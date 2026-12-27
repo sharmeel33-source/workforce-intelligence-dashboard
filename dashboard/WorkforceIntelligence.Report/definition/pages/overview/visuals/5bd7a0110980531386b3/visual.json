@@ -6,7 +6,7 @@
     "y": 184,
     "z": 9,
     "width": 827,
-    "height": 250,
+    "height": 204,
     "tabOrder": 9
   },
   "visual": {
@@ -29,6 +29,7 @@
               },
               "queryRef": "Dim_Date.YearMonth",
               "nativeQueryRef": "YearMonth",
+              "displayName": "YearMonth",
               "active": true
             }
           ]

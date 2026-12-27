@@ -3,10 +3,10 @@
   "name": "0b88d8f90b4c5a7da056",
   "position": {
     "x": 16,
-    "y": 444,
+    "y": 396,
     "z": 11,
-    "width": 200,
-    "height": 72,
+    "width": 220,
+    "height": 66,
     "tabOrder": 11
   },
   "visual": {
@@ -29,6 +29,7 @@
               },
               "queryRef": "KPI_Selector.KPI",
               "nativeQueryRef": "KPI",
+              "displayName": "KPI",
               "active": true
             }
           ]
@@ -57,6 +58,66 @@
                 "Literal": {
                   "Value": "false"
                 }
+              }
+            }
+          }
+        }
+      ],
+      "selection": [
+        {
+          "properties": {
+            "strictSingleSelect": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "filter": {
+              "filter": {
+                "Version": 2,
+                "From": [
+                  {
+                    "Name": "s",
+                    "Entity": "KPI_Selector",
+                    "Type": 0
+                  }
+                ],
+                "Where": [
+                  {
+                    "Condition": {
+                      "In": {
+                        "Expressions": [
+                          {
+                            "Column": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Source": "s"
+                                }
+                              },
+                              "Property": "KPI"
+                            }
+                          }
+                        ],
+                        "Values": [
+                          [
+                            {
+                              "Literal": {
+                                "Value": "'Headcount'"
+                              }
+                            }
+                          ]
+                        ]
+                      }
+                    }
+                  }
+                ]
               }
             }
           }

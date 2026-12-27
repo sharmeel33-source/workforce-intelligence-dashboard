@@ -9,10 +9,13 @@
 - **Redacted pay** becomes blank and is excluded from averages; the share redacted is shown.
 - **`length_of_service_years` is federal service**, not time at this agency. OPM's `tenure` column is a retention category and is not used.
 - **Synthetic company:** six offices, seven departments, January 2023 to November 2026, fixed seed 42, salaries in USD.
+- **Synthetic ages** are raised where needed so that nobody joined before the age of 18. This is applied after the simulation, so hires and exits are unaffected.
 
 ## Model
 - Month-end snapshot fact (`Fact_Headcount`) so headcount, salary and tenure are correct for any period.
 - Real and synthetic tables have no relationship to each other. Real tables use their own `Real_Month` table.
+- The KPI switch has a dynamic format string, so attrition shows as a percentage (compatibility level 1601).
+- Drill-through to an employee ignores the source page's filters, so their full history is shown.
 - Attrition rate = exits / average month-end headcount. It is not annualised; the headline card uses a rolling 12 months.
 - Cleaning is written twice on purpose (SQL and Power Query) and both are tested against the same independent values.
 

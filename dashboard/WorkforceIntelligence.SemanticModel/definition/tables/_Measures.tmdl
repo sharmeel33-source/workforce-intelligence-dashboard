@@ -86,6 +86,11 @@ table _Measures
 		formatString: #,0
 		displayFolder: Attrition
 
+	/// Month-end snapshots in which the person was employed; lists everyone present in a period, leavers included.
+	measure 'Month-ends Employed' = COUNTROWS(Fact_Headcount)
+		formatString: #,0
+		displayFolder: Workforce
+
 	/// Resignations and retirements.
 	measure 'Voluntary Exits' = CALCULATE([Exits], Fact_Exit[exit_type] = "Voluntary")
 		formatString: #,0
@@ -187,8 +192,9 @@ table _Measures
 			    "Exits", [Exits],
 			    "Attrition Rate", [Attrition Rate],
 			    "Average Salary", [Average Salary])
-		formatString: #,0.0
 		displayFolder: Workforce
+
+		formatStringDefinition = SWITCH(SELECTEDVALUE(KPI_Selector[KPI]), "Attrition Rate", "0.0%", "#,0")
 
 	/// Chart caption.
 	measure 'Selected KPI Title' = SELECTEDVALUE(KPI_Selector[KPI], "Headcount") & " by department"

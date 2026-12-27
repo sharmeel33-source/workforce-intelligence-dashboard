@@ -29,6 +29,7 @@
               },
               "queryRef": "Fact_Performance.rating",
               "nativeQueryRef": "rating",
+              "displayName": "Rating",
               "active": true
             }
           ]

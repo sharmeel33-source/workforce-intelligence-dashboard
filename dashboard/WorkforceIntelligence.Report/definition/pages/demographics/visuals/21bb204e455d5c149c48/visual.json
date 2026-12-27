@@ -29,6 +29,7 @@
               },
               "queryRef": "Dim_Location.region",
               "nativeQueryRef": "region",
+              "displayName": "Region",
               "active": true
             }
           ]
