@@ -7,4 +7,5 @@ data/processed/*.db
 # Power BI local cache and user settings
 **/.pbi/
 *.pbix
+!dashboard/*.pbix
 tests/dax/*.log
