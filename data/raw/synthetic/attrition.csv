@@ -1,0 +1,1320 @@
+employee_id,resignation_date,exit_date,exit_reason,exit_type
+E00001,2023-03-15,2023-04-23,Work-life balance,Voluntary
+E00005,2025-01-03,2025-01-21,Work-life balance,Voluntary
+E00007,2023-04-21,2023-05-24,Career growth,Voluntary
+E00008,2023-12-27,2024-01-31,Better opportunity,Voluntary
+E00010,2023-03-24,2023-05-02,Relocation,Voluntary
+E00013,2026-02-14,2026-03-17,Relocation,Voluntary
+E00014,2023-06-08,2023-07-02,Career growth,Voluntary
+E00015,2025-03-18,2025-04-08,Performance,Involuntary
+E00016,2025-07-20,2025-08-08,Better opportunity,Voluntary
+E00021,2026-07-16,06/08/2026,Redundancy,Involuntary
+E00025,2023-07-31,2023-09-02,Work-life balance,Voluntary
+E00027,2023-10-29,2023-11-25,Better opportunity,Voluntary
+E00030,2024-10-13,2024-10-30,Compensation,Voluntary
+E00033,2023-10-27,2023-11-25,Career growth,Voluntary
+E00034,2024-07-28,2024-08-22,Compensation,Voluntary
+E00035,2024-02-16,2024-03-03,Compensation,Voluntary
+E00040,2023-08-30,2023-09-20,Compensation,Voluntary
+E00041,2023-06-06,2023-07-11,Relocation,Voluntary
+E00044,2023-03-18,2023-04-07,Work-life balance,Voluntary
+E00045,2024-11-19,2024-12-06,Work-life balance,Voluntary
+E00049,2025-11-24,2026-01-02,Performance,Involuntary
+E00051,2025-12-29,2026-02-05,Compensation,Voluntary
+E00052,2025-11-30,2026-01-02,Redundancy,Involuntary
+E00053,2025-08-27,2025-10-10,Relocation,Voluntary
+E00054,2023-05-14,2023-06-26,Better opportunity,Voluntary
+E00056,2023-12-08,26/12/2023,Better opportunity,Voluntary
+E00057,2023-07-25,2023-08-23,Performance,Involuntary
+E00058,2025-05-17,2025-06-01,Relocation,Voluntary
+E00060,2023-03-20,2023-04-17,Better opportunity,Voluntary
+E00063,2023-01-28,2023-03-09,Relocation,Voluntary
+E00066,2024-06-15,2024-07-29,Compensation,Voluntary
+E00067,2023-02-23,2023-04-04,Compensation,Voluntary
+E00068,2026-05-10,2026-06-14,Career growth,Voluntary
+E00071,2025-06-08,2025-06-28,Compensation,Voluntary
+E00073,2023-05-16,2023-06-08,Performance,Involuntary
+E00074,2025-07-08,2025-07-19,Compensation,Voluntary
+E00075,2026-01-31,2026-02-26,Career growth,Voluntary
+E00076,2023-08-13,2023-09-25,Performance,Involuntary
+E00078,2025-03-21,2025-04-29,Relocation,Voluntary
+E00079,2023-12-12,2023-12-27,Career growth,Voluntary
+E00080,2023-01-21,2023-02-02,Career growth,Voluntary
+E00082,2024-02-23,2024-03-14,Work-life balance,Voluntary
+E00085,2025-12-12,2026-01-15,Work-life balance,Voluntary
+E00088,2025-12-29,2026-02-11,Career growth,Voluntary
+E00089,2024-06-17,2024-07-28,Work-life balance,Voluntary
+E00090,2023-05-02,2023-06-03,Better opportunity,Voluntary
+E00092,2024-11-13,2024-12-10,Better opportunity,Voluntary
+E00094,2023-08-29,2023-09-16,Career growth,Voluntary
+E00099,2024-07-26,2024-09-02,Compensation,Voluntary
+E00100,2024-06-09,2024-07-10,Work-life balance,Voluntary
+E00109,2023-01-22,2023-02-24,Compensation,Voluntary
+E00113,2024-09-19,2024-10-27,Better opportunity,Voluntary
+E00120,2025-01-22,2025-02-04,Better opportunity,Voluntary
+E00124,2025-12-19,2026-01-26,Career growth,Voluntary
+E00125,2023-05-12,2023-06-03,Work-life balance,Voluntary
+E00127,2023-04-25,2023-05-18,Work-life balance,Voluntary
+E00134,2023-03-07,2023-03-22,Compensation,Voluntary
+E00138,2023-04-09,2023-04-26,Compensation,Voluntary
+E00140,2026-03-26,2026-05-09,Compensation,Voluntary
+E00142,2024-01-19,2024-02-06,Relocation,Voluntary
+E00144,2025-07-17,2025-08-22,Relocation,Voluntary
+E00145,2023-04-16,2023-05-04,Work-life balance,Voluntary
+E00146,2025-04-17,2025-04-30,Better opportunity,Voluntary
+E00156,2024-10-21,2024-11-24,Compensation,Voluntary
+E00157,2023-06-20,2023-07-15,Better opportunity,Voluntary
+E00160,2025-01-31,2025-02-24,Better opportunity,Voluntary
+E00164,2025-10-05,2025-11-06,Better opportunity,Voluntary
+E00165,2023-07-09,2023-08-22,Better opportunity,Voluntary
+E00167,2024-07-25,2024-08-08,Career growth,Voluntary
+E00169,2024-04-09,2024-04-26,Career growth,Voluntary
+E00170,2024-05-05,2024-06-11,Better opportunity,Voluntary
+E00171,2026-06-12,2026-07-25,Performance,Involuntary
+E00173,2024-09-24,2024-10-28,Relocation,Voluntary
+E00175,2026-10-24,2026-11-05,Compensation,Voluntary
+E00180,2023-03-27,2023-04-06,Career growth,Voluntary
+E00181,2023-07-15,2023-08-21,Work-life balance,Voluntary
+E00182,2024-01-20,2024-02-20,Career growth,Voluntary
+E00183,2023-12-19,2024-01-22,Compensation,Voluntary
+E00185,2024-09-22,2024-10-10,Compensation,Voluntary
+E00190,2023-06-14,2023-07-20,Work-life balance,Voluntary
+E00194,2023-12-21,2024-01-15,Career growth,Voluntary
+E00195,2024-01-23,2024-02-07,Career growth,Voluntary
+E00200,2024-11-28,2025-01-03,Career growth,Voluntary
+E00207,2023-02-20,2023-04-02,Relocation,Voluntary
+E00208,2025-01-09,2025-02-19,Career growth,Voluntary
+E00209,2024-08-11,2024-08-29,Career growth,Voluntary
+E00217,2024-06-09,2024-07-16,Better opportunity,Voluntary
+E00220,2025-02-20,2025-04-01,Better opportunity,Voluntary
+E00221,2024-09-22,2024-10-05,Career growth,Voluntary
+E00222,2026-06-27,2026-07-17,Performance,Involuntary
+E00226,2024-01-22,2024-02-21,Work-life balance,Voluntary
+E00228,2025-02-24,2025-03-22,Relocation,Voluntary
+E00229,2022-12-01,2023-01-01,Better opportunity,Voluntary
+E00232,2023-08-10,2023-08-23,Work-life balance,Voluntary
+E00239,2023-01-08,02/02/2023,Work-life balance,Voluntary
+E00240,2024-03-28,2024-04-30,Career growth,Voluntary
+E00241,2025-11-03,2025-12-03,Better opportunity,Voluntary
+E00243,2023-11-18,2023-12-17,Career growth,Voluntary
+E00245,2023-01-28,2023-02-23,Career growth,Voluntary
+E00246,2026-09-25,2026-10-23,Compensation,Voluntary
+E00253,2022-12-31,2023-01-16,Better opportunity,Voluntary
+E00254,2025-02-04,2025-03-16,Career growth,Voluntary
+E00258,2023-02-15,2023-03-21,Career growth,Voluntary
+E00259,2023-09-07,2023-10-03,Better opportunity,Voluntary
+E00260,2023-02-24,2023-03-23,Work-life balance,Voluntary
+E00261,2025-02-20,2025-03-10,Compensation,Voluntary
+E00265,2024-05-13,2024-05-23,Redundancy,Involuntary
+E00267,2026-07-12,2026-08-07,Performance,Involuntary
+E00268,2024-06-02,2024-07-06,Career growth,Voluntary
+E00277,2023-10-12,2023-11-24,Compensation,Voluntary
+E00281,2025-12-19,2026-01-24,Work-life balance,Voluntary
+E00282,2026-09-23,2026-11-03,Relocation,Voluntary
+E00283,2024-11-07,2024-11-17,Redundancy,Involuntary
+E00289,2023-04-20,2023-05-07,Compensation,Voluntary
+E00294,2026-07-13,2026-08-06,Career growth,Voluntary
+E00296,2025-04-27,2025-05-26,Performance,Involuntary
+E00299,2025-03-02,2025-04-03,Better opportunity,Voluntary
+E00300,2023-12-16,2024-01-25,Career growth,Voluntary
+E00302,2024-08-07,2024-08-18,Performance,Involuntary
+E00305,2026-04-01,2026-04-22,Compensation,Voluntary
+E00308,2024-05-14,2024-06-07,Better opportunity,Voluntary
+E00310,2025-06-20,2025-07-13,Career growth,Voluntary
+E00314,2026-01-02,2026-02-10,Compensation,Voluntary
+E00317,2025-04-20,2025-05-22,Better opportunity,Voluntary
+E00318,2024-06-22,2024-07-17,Better opportunity,Voluntary
+E00322,2023-01-05,2023-01-25,Relocation,Voluntary
+E00323,2023-10-05,2023-11-01,Performance,Involuntary
+E00324,2023-03-27,2023-04-11,Compensation,Voluntary
+E00325,2023-04-19,2023-04-30,Career growth,Voluntary
+E00326,2026-08-19,2026-09-12,Better opportunity,Voluntary
+E00327,2024-06-05,2024-07-09,Better opportunity,Voluntary
+E00329,2023-10-13,2023-11-12,Relocation,Voluntary
+E00330,2025-03-22,2025-04-19,Performance,Involuntary
+E00335,2022-12-30,2023-02-09,Redundancy,Involuntary
+E00336,2025-07-16,2025-08-09,Career growth,Voluntary
+E00337,2022-12-29,2023-02-03,Career growth,Voluntary
+E00339,2026-03-23,2026-05-06,Compensation,Voluntary
+E00340,2025-04-02,2025-04-19,Relocation,Voluntary
+E00342,2023-12-02,2023-12-24,Career growth,Voluntary
+E00345,2024-02-20,2024-03-31,Work-life balance,Voluntary
+E00346,2026-09-15,2026-10-26,Better opportunity,Voluntary
+E00349,2025-04-20,2025-05-23,Redundancy,Involuntary
+E00352,2023-09-12,2023-10-23,Redundancy,Involuntary
+E00353,2026-07-24,2026-08-06,Relocation,Voluntary
+E00357,2025-08-19,2025-09-01,Career growth,Voluntary
+E00358,2023-10-20,2023-11-27,Relocation,Voluntary
+E00361,2023-04-03,2023-04-27,Compensation,Voluntary
+E00362,2024-03-17,2024-04-28,Compensation,Voluntary
+E00363,2024-05-12,2024-06-04,Better opportunity,Voluntary
+E00366,2023-06-13,2023-06-28,Better opportunity,Voluntary
+E00367,2024-06-04,2024-07-09,Compensation,Voluntary
+E00368,2025-11-05,2025-12-14,Redundancy,Involuntary
+E00369,2024-12-11,2025-01-20,Better opportunity,Voluntary
+E00370,2023-05-22,2023-06-15,Work-life balance,Voluntary
+E00377,2024-06-20,2024-07-02,Work-life balance,Voluntary
+E00378,2023-06-08,2023-07-21,Compensation,Voluntary
+E00382,2023-10-05,2023-11-10,Better opportunity,Voluntary
+E00385,2025-02-28,2025-04-07,Better opportunity,Voluntary
+E00387,2024-09-03,2024-09-20,Better opportunity,Voluntary
+E00389,2024-12-29,2025-02-06,Work-life balance,Voluntary
+E00391,2023-02-27,2023-03-22,Better opportunity,Voluntary
+E00393,2024-12-24,2025-01-26,Career growth,Voluntary
+E00394,2024-01-12,2024-02-21,Compensation,Voluntary
+E00395,2023-03-26,2023-05-04,Compensation,Voluntary
+E00396,2023-01-19,2023-02-01,Relocation,Voluntary
+E00397,2023-12-04,2024-01-09,Relocation,Voluntary
+E00401,2025-08-29,2025-09-10,Relocation,Voluntary
+E00404,2023-05-27,2023-06-30,Career growth,Voluntary
+E00405,2024-09-21,2024-10-10,Compensation,Voluntary
+E00407,2026-08-01,2026-08-16,Work-life balance,Voluntary
+E00410,2023-04-23,2023-05-20,Redundancy,Involuntary
+E00413,2026-08-16,2026-09-25,Better opportunity,Voluntary
+E00416,2024-02-15,2024-03-11,Relocation,Voluntary
+E00417,2025-05-09,2025-06-05,Compensation,Voluntary
+E00418,2024-01-21,2024-02-20,Compensation,Voluntary
+E00420,2023-03-16,2023-04-01,Compensation,Voluntary
+E00424,2023-08-03,2023-09-01,Better opportunity,Voluntary
+E00429,2026-08-08,2026-09-07,Relocation,Voluntary
+E00432,2025-07-09,2025-08-03,Work-life balance,Voluntary
+E00433,2023-08-09,2023-08-29,Relocation,Voluntary
+E00436,2023-01-05,2023-01-21,Better opportunity,Voluntary
+E00440,2026-02-22,2026-03-04,Compensation,Voluntary
+E00447,2023-06-06,2023-06-24,Compensation,Voluntary
+E00449,2024-05-21,2024-06-14,Career growth,Voluntary
+E00455,2024-04-07,2024-05-09,Relocation,Voluntary
+E00458,2023-08-03,2023-08-28,Relocation,Voluntary
+E00459,2023-05-16,2023-06-25,Work-life balance,Voluntary
+E00460,2026-04-06,2026-05-03,Career growth,Voluntary
+E00462,2024-06-05,2024-07-01,Compensation,Voluntary
+E00463,2025-01-14,2025-02-04,Career growth,Voluntary
+E00469,2024-05-09,2024-06-13,Performance,Involuntary
+E00472,2025-08-01,2025-08-21,Work-life balance,Voluntary
+E00474,2025-08-19,2025-09-06,Career growth,Voluntary
+E00478,2022-12-27,2023-01-28,Better opportunity,Voluntary
+E00480,2024-05-22,2024-06-16,Relocation,Voluntary
+E00483,2024-07-11,2024-08-22,Work-life balance,Voluntary
+E00484,2022-12-27,2023-01-28,Performance,Involuntary
+E00487,2023-03-30,2023-05-13,Work-life balance,Voluntary
+E00488,2024-01-06,2024-02-05,Performance,Involuntary
+E00491,2023-06-11,2023-06-27,Better opportunity,Voluntary
+E00496,2024-12-11,2024-12-27,Better opportunity,Voluntary
+E00499,2023-04-04,2023-04-16,Compensation,Voluntary
+E00500,2024-03-30,2024-05-08,Compensation,Voluntary
+E00501,2025-05-28,2025-06-08,Performance,Involuntary
+E00502,2023-11-05,2023-11-26,Career growth,Voluntary
+E00505,2025-02-28,2025-03-21,Career growth,Voluntary
+E00506,2025-04-01,2025-05-13,Career growth,Voluntary
+E00507,2025-11-09,2025-11-30,Compensation,Voluntary
+E00509,2023-04-14,2023-05-28,Redundancy,Involuntary
+E00516,2024-04-11,2024-05-21,Relocation,Voluntary
+E00517,2025-02-28,2025-04-07,Work-life balance,Voluntary
+E00518,2025-05-10,2025-06-03,Relocation,Voluntary
+E00519,2024-11-04,2024-12-07,Relocation,Voluntary
+E00522,2025-03-25,2025-05-04,Better opportunity,Voluntary
+E00523,2023-07-14,2023-08-17,Compensation,Voluntary
+E00525,2024-06-14,2024-07-16,Better opportunity,Voluntary
+E00527,2026-01-09,2026-02-02,Better opportunity,Voluntary
+E00529,2025-02-25,2025-04-01,Compensation,Voluntary
+E00531,2024-09-10,2024-09-27,Work-life balance,Voluntary
+E00534,2023-05-22,2023-06-25,Better opportunity,Voluntary
+E00535,2024-06-24,2024-07-24,Relocation,Voluntary
+E00536,2023-05-11,05/06/2023,Career growth,Voluntary
+E00540,2024-11-15,2024-12-10,Better opportunity,Voluntary
+E00541,2026-06-27,2026-07-15,Relocation,Voluntary
+E00542,2025-03-30,2025-04-17,Relocation,Voluntary
+E00544,2024-03-25,2024-05-07,Career growth,Voluntary
+E00547,2023-01-12,2023-01-31,Career growth,Voluntary
+E00549,2025-02-04,2025-02-28,Redundancy,Involuntary
+E00550,2024-12-27,2025-02-03,Career growth,Voluntary
+E00554,2023-04-02,2023-05-03,Better opportunity,Voluntary
+E00555,2023-12-11,2024-01-24,Better opportunity,Voluntary
+E00558,2024-02-26,2024-03-20,Career growth,Voluntary
+E00559,2024-07-01,2024-07-23,Compensation,Voluntary
+E00561,2023-06-10,2023-07-07,Compensation,Voluntary
+E00563,2026-09-27,2026-11-01,Career growth,Voluntary
+E00564,2025-07-23,2025-08-16,Relocation,Voluntary
+E00565,2023-01-12,2023-01-29,Better opportunity,Voluntary
+E00566,2024-09-20,2024-10-13,Better opportunity,Voluntary
+E00570,2023-04-13,2023-04-28,Work-life balance,Voluntary
+E00573,2025-03-19,2025-04-15,Performance,Involuntary
+E00575,2024-11-09,2024-12-17,Performance,Involuntary
+E00576,2024-08-13,2024-09-16,Better opportunity,Voluntary
+E00578,2024-03-21,2024-04-17,Career growth,Voluntary
+E00580,2022-12-22,2023-01-23,Better opportunity,Voluntary
+E00581,2024-11-13,2024-12-08,Compensation,Voluntary
+E00583,2025-06-15,2025-07-11,Better opportunity,Voluntary
+E00592,2026-06-14,2026-07-02,Career growth,Voluntary
+E00595,2023-03-27,2023-04-19,Compensation,Voluntary
+E00600,2026-04-16,2026-04-27,Better opportunity,Voluntary
+E00604,2023-05-01,2023-05-31,Compensation,Voluntary
+E00608,2023-08-09,2023-08-24,Better opportunity,Voluntary
+E00609,2023-05-28,2023-06-13,Career growth,Voluntary
+E00610,2024-10-13,2024-11-20,Better opportunity,Voluntary
+E00613,2026-04-02,2026-04-25,Better opportunity,Voluntary
+E00618,2024-09-06,2024-09-22,Better opportunity,Voluntary
+E00620,2023-03-20,2023-04-10,Career growth,Voluntary
+E00622,2025-01-04,2025-01-17,Better opportunity,Voluntary
+E00624,2023-03-14,2023-04-18,Career growth,Voluntary
+E00627,2025-06-16,2025-07-14,Better opportunity,Voluntary
+E00630,2024-04-29,2024-06-03,Better opportunity,Voluntary
+E00631,2024-01-05,2024-01-31,Better opportunity,Voluntary
+E00634,2023-06-11,2023-07-23,Career growth,Voluntary
+E00635,2023-03-07,2023-03-20,Redundancy,Involuntary
+E00636,2025-04-16,2025-05-29,Compensation,Voluntary
+E00638,2025-12-18,2026-01-20,Better opportunity,Voluntary
+E00639,2024-11-03,2024-12-04,Compensation,Voluntary
+E00640,2024-10-31,2024-11-19,Performance,Involuntary
+E00641,2025-05-19,2025-06-29,Career growth,Voluntary
+E00644,2023-06-19,2023-07-15,Compensation,Voluntary
+E00646,2026-03-04,2026-03-30,Better opportunity,Voluntary
+E00647,2025-05-05,2025-06-18,Compensation,Voluntary
+E00648,2024-02-25,2024-03-09,Performance,Involuntary
+E00649,2025-04-05,2025-05-08,Compensation,Voluntary
+E00650,2025-10-02,2025-10-29,Career growth,Voluntary
+E00651,2023-09-21,2023-10-06,Better opportunity,Voluntary
+E00653,2023-01-24,19/02/2023,Better opportunity,Voluntary
+E00654,2026-06-27,2026-07-20,Better opportunity,Voluntary
+E00655,2023-05-31,2023-06-23,Compensation,Voluntary
+E00656,2026-09-20,2026-10-17,Better opportunity,Voluntary
+E00657,2024-08-16,2024-09-09,Performance,Involuntary
+E00658,2025-12-23,2026-01-02,Better opportunity,Voluntary
+E00662,2023-07-13,2023-08-04,Redundancy,Involuntary
+E00663,2024-05-03,2024-06-07,Better opportunity,Voluntary
+E00664,2025-02-25,2025-03-18,Work-life balance,Voluntary
+E00665,2023-06-02,2023-07-11,Career growth,Voluntary
+E00668,2026-02-10,2026-03-22,Career growth,Voluntary
+E00670,2024-04-25,2024-05-15,Performance,Involuntary
+E00671,2024-10-09,2024-11-05,Work-life balance,Voluntary
+E00673,2024-07-20,2024-08-27,Compensation,Voluntary
+E00676,2023-02-24,2023-03-26,Compensation,Voluntary
+E00677,2023-09-13,2023-09-23,Career growth,Voluntary
+E00678,2025-12-07,2026-01-02,Career growth,Voluntary
+E00679,2024-02-29,2024-04-04,Work-life balance,Voluntary
+E00680,2023-03-11,2023-03-22,Better opportunity,Voluntary
+E00682,2025-03-19,2025-04-17,Work-life balance,Voluntary
+E00684,2024-03-26,2024-04-25,Performance,Involuntary
+E00687,2022-12-16,2023-01-22,Career growth,Voluntary
+E00688,2024-02-16,2024-02-26,Better opportunity,Voluntary
+E00689,2025-01-01,2025-01-12,Better opportunity,Voluntary
+E00693,2026-03-27,2026-05-10,Career growth,Voluntary
+E00697,2025-06-04,2025-06-27,Better opportunity,Voluntary
+E00700,2023-08-14,2023-09-16,Work-life balance,Voluntary
+E00701,2026-08-20,2026-09-15,Redundancy,Involuntary
+E00704,2026-08-05,2026-09-15,Compensation,Voluntary
+E00705,2023-07-31,2023-08-30,Relocation,Voluntary
+E00707,2025-03-29,2025-04-08,Compensation,Voluntary
+E00708,2026-06-02,2026-06-22,Better opportunity,Voluntary
+E00710,2024-12-22,2025-01-11,Better opportunity,Voluntary
+E00712,2024-12-01,2024-12-19,Better opportunity,Voluntary
+E00713,2023-11-01,2023-11-23,Better opportunity,Voluntary
+E00720,2024-12-05,2024-12-27,Compensation,Voluntary
+E00723,2024-09-04,2024-09-16,Work-life balance,Voluntary
+E00724,2026-06-24,2026-08-05,Career growth,Voluntary
+E00726,2023-06-19,2023-07-31,Career growth,Voluntary
+E00729,2024-06-27,2024-07-09,Better opportunity,Voluntary
+E00732,2024-01-15,2024-01-31,Career growth,Voluntary
+E00738,2024-02-13,2024-03-04,Relocation,Voluntary
+E00740,2023-03-24,2023-04-18,Performance,Involuntary
+E00744,2023-03-01,07/04/2023,Performance,Involuntary
+E00745,2025-08-17,2025-09-01,Better opportunity,Voluntary
+E00746,2023-12-15,2024-01-12,Better opportunity,Voluntary
+E00750,2023-07-03,2023-07-14,Career growth,Voluntary
+E00752,2023-11-29,2024-01-12,Career growth,Voluntary
+E00754,2023-06-16,2023-07-16,Better opportunity,Voluntary
+E00759,2023-04-26,2023-05-09,Redundancy,Involuntary
+E00760,2023-05-09,2023-06-01,Compensation,Voluntary
+E00766,2026-09-29,2026-10-20,Work-life balance,Voluntary
+E00767,2023-01-26,2023-02-24,Work-life balance,Voluntary
+E00768,2023-08-08,2023-09-10,Compensation,Voluntary
+E00769,2026-04-23,2026-05-24,Compensation,Voluntary
+E00771,2022-12-12,2023-01-25,Better opportunity,Voluntary
+E00772,2024-10-19,2024-11-05,Better opportunity,Voluntary
+E00773,2023-06-18,2023-07-10,Better opportunity,Voluntary
+E00776,2024-10-29,2024-11-11,Performance,Involuntary
+E00777,2024-08-02,2024-09-08,Work-life balance,Voluntary
+E00778,2025-09-27,2025-10-24,Better opportunity,Voluntary
+E00780,2023-10-04,2023-10-19,Career growth,Voluntary
+E00783,2024-01-28,2024-03-03,Better opportunity,Voluntary
+E00785,2026-02-01,2026-02-20,Performance,Involuntary
+E00786,2025-02-15,2025-03-01,Better opportunity,Voluntary
+E00790,2023-04-03,2023-04-14,Performance,Involuntary
+E00794,2023-01-24,2023-02-23,Better opportunity,Voluntary
+E00800,2023-10-03,2023-11-05,Better opportunity,Voluntary
+E00802,2026-03-01,2026-04-03,Relocation,Voluntary
+E00803,2023-10-11,2023-11-22,Better opportunity,Voluntary
+E00804,2023-04-03,2023-05-09,Career growth,Voluntary
+E00808,2023-08-30,2023-10-07,Performance,Involuntary
+E00809,2023-03-24,2023-04-30,Career growth,Voluntary
+E00810,2025-05-12,2025-06-10,Compensation,Voluntary
+E00814,2023-04-10,2023-05-23,Compensation,Voluntary
+E00816,2026-04-12,2026-05-13,Better opportunity,Voluntary
+E00820,2022-12-14,2023-01-09,Better opportunity,Voluntary
+E00822,2024-03-17,2024-04-18,Compensation,Voluntary
+E00823,2025-09-23,2025-10-03,Relocation,Voluntary
+E00824,2024-04-13,2024-05-20,Compensation,Voluntary
+E00825,2024-01-18,2024-02-09,Performance,Involuntary
+E00827,2023-07-07,2023-07-22,Better opportunity,Voluntary
+E00828,2024-01-28,2024-02-25,Career growth,Voluntary
+E00835,2023-02-23,2023-03-05,Career growth,Voluntary
+E00837,2024-02-12,2024-03-22,Compensation,Voluntary
+E00838,2023-01-12,2023-01-28,Work-life balance,Voluntary
+E00839,2023-01-30,2023-03-05,Compensation,Voluntary
+E00841,2026-07-03,2026-08-13,Better opportunity,Voluntary
+E00842,2025-11-23,2025-12-06,Better opportunity,Voluntary
+E00843,2026-06-27,2026-07-13,Better opportunity,Voluntary
+E00846,2024-03-20,2024-04-08,Compensation,Voluntary
+E00848,2025-12-06,2026-01-16,Work-life balance,Voluntary
+E00852,2025-10-30,2025-12-04,Relocation,Voluntary
+E00853,2026-03-10,2026-04-21,Better opportunity,Voluntary
+E00854,2023-01-18,2023-02-15,Compensation,Voluntary
+E00855,2023-01-08,2023-01-27,Better opportunity,Voluntary
+E00856,2024-01-13,2024-01-25,Better opportunity,Voluntary
+E00862,2024-04-21,2024-05-12,Better opportunity,Voluntary
+E00863,2023-11-14,2023-11-29,Performance,Involuntary
+E00864,2023-11-24,2023-12-28,Better opportunity,Voluntary
+E00866,2023-01-04,2023-02-09,Better opportunity,Voluntary
+E00867,2026-02-02,2026-02-25,Work-life balance,Voluntary
+E00872,2025-11-25,2026-01-04,Compensation,Voluntary
+E00874,2023-05-21,2023-06-16,Better opportunity,Voluntary
+E00875,2024-07-11,2024-08-05,Relocation,Voluntary
+E00877,2023-03-03,2023-03-24,Work-life balance,Voluntary
+E00878,2025-01-16,2025-02-27,Compensation,Voluntary
+E00879,2023-03-23,2023-04-26,Career growth,Voluntary
+E00880,2023-06-25,2023-07-09,Compensation,Voluntary
+E00884,2026-03-12,2026-03-31,Career growth,Voluntary
+E00886,2026-10-27,2026-11-12,Work-life balance,Voluntary
+E00889,2023-11-27,2023-12-11,Compensation,Voluntary
+E00890,2025-07-30,2025-08-30,Work-life balance,Voluntary
+E00892,2023-06-27,2023-07-07,Redundancy,Involuntary
+E00894,2025-06-04,2025-06-29,Compensation,Voluntary
+E00895,2025-08-19,2025-09-18,Work-life balance,Voluntary
+E00899,2024-06-29,2024-08-06,Compensation,Voluntary
+E00901,2023-10-09,2023-10-28,Career growth,Voluntary
+E00902,2023-04-27,2023-06-01,Better opportunity,Voluntary
+E00908,2025-03-23,2025-04-24,Work-life balance,Voluntary
+E00911,2024-03-26,2024-04-13,Career growth,Voluntary
+E00913,2022-12-25,2023-01-31,Career growth,Voluntary
+E00915,2023-09-18,2023-10-30,Better opportunity,Voluntary
+E00918,2026-01-25,2026-03-07,Career growth,Voluntary
+E00920,2023-06-15,2023-07-15,Work-life balance,Voluntary
+E00921,2025-05-29,2025-06-16,Career growth,Voluntary
+E00922,2026-07-29,2026-09-03,Career growth,Voluntary
+E00923,2024-06-01,2024-06-21,Career growth,Voluntary
+E00924,2026-01-07,2026-01-17,Relocation,Voluntary
+E00926,2023-05-14,2023-06-14,Compensation,Voluntary
+E00927,2023-05-21,2023-06-24,Career growth,Voluntary
+E00930,2023-06-25,2023-07-20,Better opportunity,Voluntary
+E00933,2023-10-06,2023-10-16,Career growth,Voluntary
+E00935,2024-04-01,2024-05-03,Better opportunity,Voluntary
+E00938,2023-10-19,2023-11-29,Performance,Involuntary
+E00940,2023-05-18,2023-06-26,Work-life balance,Voluntary
+E00941,2026-08-16,2026-09-06,Performance,Involuntary
+E00943,2023-08-31,2023-09-16,Redundancy,Involuntary
+E00945,2023-10-04,2023-11-07,Better opportunity,Voluntary
+E00946,2023-08-07,2023-09-08,Performance,Involuntary
+E00948,2022-12-14,2023-01-10,Compensation,Voluntary
+E00949,2025-11-19,2025-12-12,Compensation,Voluntary
+E00951,2023-08-02,2023-08-15,Work-life balance,Voluntary
+E00953,2025-03-19,2025-04-20,Work-life balance,Voluntary
+E00955,2023-10-11,2023-10-30,Compensation,Voluntary
+E00956,2023-11-05,2023-12-06,Relocation,Voluntary
+E00957,2024-12-07,2025-01-05,Performance,Involuntary
+E00958,2024-03-28,2024-04-23,Compensation,Voluntary
+E00960,2026-09-13,2026-10-01,Performance,Involuntary
+E00964,2024-05-17,2024-06-05,Better opportunity,Voluntary
+E00965,2023-03-24,2023-04-22,Compensation,Voluntary
+E00968,2025-05-26,2025-06-12,Career growth,Voluntary
+E00969,2023-04-10,2023-05-18,Better opportunity,Voluntary
+E00970,2024-09-21,2024-10-31,Redundancy,Involuntary
+E00971,2023-02-25,2023-03-18,Better opportunity,Voluntary
+E00973,2024-09-27,2024-10-20,Better opportunity,Voluntary
+E00974,2024-01-28,2024-03-09,Compensation,Voluntary
+E00976,2025-03-31,2025-04-12,Career growth,Voluntary
+E00978,2025-12-28,2026-01-16,Work-life balance,Voluntary
+E00979,2026-04-22,2026-05-25,Redundancy,Involuntary
+E00980,2024-03-09,2024-03-19,Compensation,Voluntary
+E00981,2026-01-22,2026-02-04,Performance,Involuntary
+E00984,2025-12-31,2026-01-14,Performance,Involuntary
+E00985,2024-08-02,2024-08-23,Work-life balance,Voluntary
+E00989,2023-04-08,2023-04-21,Performance,Involuntary
+E00990,2026-02-06,2026-02-18,Work-life balance,Voluntary
+E00991,2023-10-15,2023-10-28,Better opportunity,Voluntary
+E00993,2023-07-23,2023-08-20,Career growth,Voluntary
+E00994,2023-08-29,2023-09-27,Performance,Involuntary
+E00995,2025-06-09,2025-06-21,Better opportunity,Voluntary
+E00999,2025-07-19,2025-08-20,Compensation,Voluntary
+E01005,2023-03-01,2023-04-01,Redundancy,Involuntary
+E01007,2024-07-20,2024-08-05,Career growth,Voluntary
+E01009,2023-04-01,2023-05-06,Compensation,Voluntary
+E01011,2023-03-24,2023-04-30,Better opportunity,Voluntary
+E01012,2024-12-04,2025-01-17,Better opportunity,Voluntary
+E01013,2026-05-27,2026-06-20,Compensation,Voluntary
+E01015,2024-08-19,2024-09-10,Work-life balance,Voluntary
+E01019,2023-02-16,2023-03-04,Work-life balance,Voluntary
+E01021,2023-01-12,2023-02-21,Better opportunity,Voluntary
+E01023,2024-11-21,2025-01-01,Career growth,Voluntary
+E01024,2025-12-14,2026-01-08,Better opportunity,Voluntary
+E01025,2023-05-12,2023-05-30,Work-life balance,Voluntary
+E01026,2023-07-03,2023-07-24,Career growth,Voluntary
+E01027,2026-03-26,2026-04-16,Compensation,Voluntary
+E01028,2024-03-05,2024-04-18,Better opportunity,Voluntary
+E01029,2025-01-06,2025-02-13,Career growth,Voluntary
+E01030,2023-09-04,2023-09-29,Career growth,Voluntary
+E01031,2023-03-23,2023-04-21,Work-life balance,Voluntary
+E01033,2024-04-02,2024-04-13,Redundancy,Involuntary
+E01036,2025-11-17,2025-12-04,Better opportunity,Voluntary
+E01038,2024-01-03,2024-02-03,Work-life balance,Voluntary
+E01041,2025-09-21,2025-11-02,Better opportunity,Voluntary
+E01049,2025-05-03,2025-06-08,Better opportunity,Voluntary
+E01053,2023-04-07,2023-05-09,Redundancy,Involuntary
+E01055,2023-03-17,2023-04-25,Work-life balance,Voluntary
+E01056,2025-03-16,2025-04-14,Better opportunity,Voluntary
+E01059,2023-12-19,2024-01-23,Career growth,Voluntary
+E01061,2024-08-17,2024-09-01,Redundancy,Involuntary
+E01063,2024-11-21,2025-01-02,Compensation,Voluntary
+E01065,2023-06-03,2023-07-04,Relocation,Voluntary
+E01066,2025-04-27,2025-05-17,Career growth,Voluntary
+E01067,2022-12-19,2023-01-10,Better opportunity,Voluntary
+E01068,2023-08-04,2023-09-09,Career growth,Voluntary
+E01069,2022-12-23,2023-01-26,Redundancy,Involuntary
+E01071,2025-06-12,2025-07-07,Compensation,Voluntary
+E01076,2023-03-17,2023-04-17,Performance,Involuntary
+E01078,2025-01-31,2025-03-11,Work-life balance,Voluntary
+E01080,2023-06-01,2023-07-12,Career growth,Voluntary
+E01081,2026-09-22,2026-10-09,Career growth,Voluntary
+E01082,2023-08-31,2023-10-06,Performance,Involuntary
+E01083,2026-07-30,2026-09-07,Better opportunity,Voluntary
+E01087,2026-05-28,2026-07-08,Better opportunity,Voluntary
+E01089,2022-12-09,2023-01-07,Compensation,Voluntary
+E01090,2023-08-22,2023-09-26,Relocation,Voluntary
+E01091,2024-09-29,2024-10-29,Career growth,Voluntary
+E01094,2023-07-09,2023-08-21,Better opportunity,Voluntary
+E01096,2022-11-25,2023-01-01,Relocation,Voluntary
+E01106,2024-06-25,2024-07-18,Career growth,Voluntary
+E01108,2024-07-26,2024-09-07,Better opportunity,Voluntary
+E01109,2023-04-25,2023-05-16,Career growth,Voluntary
+E01110,2024-05-13,2024-05-23,Career growth,Voluntary
+E01113,2026-08-18,2026-09-01,Compensation,Voluntary
+E01115,2023-05-20,2023-06-25,Compensation,Voluntary
+E01116,2025-02-03,2025-03-01,Better opportunity,Voluntary
+E01121,2026-02-16,2026-03-09,Compensation,Voluntary
+E01122,2023-02-23,2023-03-17,Redundancy,Involuntary
+E01124,2023-02-10,2023-03-06,Career growth,Voluntary
+E01125,2023-01-05,2023-01-21,Performance,Involuntary
+E01126,2024-07-13,2024-08-25,Better opportunity,Voluntary
+E01127,2023-03-08,2023-04-14,Relocation,Voluntary
+E01128,2024-05-19,2024-06-02,Performance,Involuntary
+E01131,2024-01-14,2024-02-01,Better opportunity,Voluntary
+E01132,2024-10-05,2024-10-31,Career growth,Voluntary
+E01140,2024-11-10,2024-11-27,Better opportunity,Voluntary
+E01142,2024-09-01,2024-09-21,Career growth,Voluntary
+E01143,2025-09-19,2025-10-26,Career growth,Voluntary
+E01146,2025-05-30,2025-06-24,Career growth,Voluntary
+E01148,2024-12-19,2025-01-20,Better opportunity,Voluntary
+E01151,2024-01-12,2024-02-09,Compensation,Voluntary
+E01156,2024-01-08,2024-02-14,Work-life balance,Voluntary
+E01158,2023-01-28,2023-03-09,Career growth,Voluntary
+E01159,2024-08-13,2024-09-25,Better opportunity,Voluntary
+E01160,2024-11-27,2024-12-09,Relocation,Voluntary
+E01163,2026-03-07,17/04/2026,Career growth,Voluntary
+E01166,2025-01-01,2025-01-28,Work-life balance,Voluntary
+E01168,2023-01-11,2023-01-27,Work-life balance,Voluntary
+E01170,2022-12-02,2023-01-14,Better opportunity,Voluntary
+E01172,2026-06-24,2026-07-24,Career growth,Voluntary
+E01173,2024-08-10,2024-09-07,Better opportunity,Voluntary
+E01177,2024-11-09,2024-12-03,Performance,Involuntary
+E01186,2024-03-26,2024-04-16,Relocation,Voluntary
+E01187,2023-11-16,2023-12-10,Better opportunity,Voluntary
+E01192,2024-12-28,2025-01-16,Work-life balance,Voluntary
+E01200,2024-04-06,2024-04-29,Relocation,Voluntary
+E01201,2025-06-27,2025-07-30,Compensation,Voluntary
+E01206,2026-09-26,06/11/2026,Better opportunity,Voluntary
+E01208,2025-05-10,2025-06-05,Compensation,Voluntary
+E01209,2023-01-22,18/02/2023,Better opportunity,Voluntary
+E01212,2023-03-14,2023-04-04,Compensation,Voluntary
+E01213,2023-10-25,2023-11-07,Performance,Involuntary
+E01216,2026-07-21,2026-08-12,Career growth,Voluntary
+E01220,2024-01-24,2024-02-19,Work-life balance,Voluntary
+E01221,2022-12-17,2023-01-10,Relocation,Voluntary
+E01222,2022-12-20,2023-01-17,Better opportunity,Voluntary
+E01224,2025-07-22,2025-09-03,Better opportunity,Voluntary
+E01227,2025-03-09,2025-03-25,Relocation,Voluntary
+E01229,2025-05-28,2025-07-01,Compensation,Voluntary
+E01233,2023-09-12,2023-10-26,Compensation,Voluntary
+E01234,2025-03-20,2025-04-05,Work-life balance,Voluntary
+E01235,2025-08-26,2025-10-07,Performance,Involuntary
+E01236,2026-04-03,2026-05-03,Performance,Involuntary
+E01239,2024-07-06,2024-07-20,Better opportunity,Voluntary
+E01242,2026-05-30,08/07/2026,Compensation,Voluntary
+E01243,2025-01-28,2025-02-20,Better opportunity,Voluntary
+E01250,2023-12-22,2024-01-21,Career growth,Voluntary
+E01251,2025-07-21,2025-08-25,Compensation,Voluntary
+E01257,2025-01-03,2025-01-23,Career growth,Voluntary
+E01259,2023-01-23,2023-02-05,Compensation,Voluntary
+E01262,2023-03-29,2023-04-25,Career growth,Voluntary
+E01264,2023-12-29,2024-02-04,Work-life balance,Voluntary
+E01265,2023-12-31,2024-02-09,Performance,Involuntary
+E01271,2026-01-02,2026-02-13,Career growth,Voluntary
+E01273,2024-05-16,2024-06-06,Compensation,Voluntary
+E01274,2022-12-16,2023-01-11,Work-life balance,Voluntary
+E01275,2023-03-16,2023-04-10,Better opportunity,Voluntary
+E01279,2023-02-23,2023-04-02,Career growth,Voluntary
+E01280,2025-05-25,2025-06-07,Performance,Involuntary
+E01284,2024-01-20,2024-02-13,Compensation,Voluntary
+E01286,2024-03-02,2024-03-26,Compensation,Voluntary
+E01287,2025-07-10,2025-08-22,Compensation,Voluntary
+E01289,2025-03-27,2025-04-15,Work-life balance,Voluntary
+E01294,2024-10-03,2024-10-31,Relocation,Voluntary
+E01295,2023-02-25,2023-03-14,Career growth,Voluntary
+E01298,2022-12-01,2023-01-14,Compensation,Voluntary
+E01303,2023-12-12,2023-12-30,Work-life balance,Voluntary
+E01304,2023-12-06,2024-01-13,Work-life balance,Voluntary
+E01306,2025-05-18,2025-06-08,Career growth,Voluntary
+E01307,2023-05-21,2023-06-23,Better opportunity,Voluntary
+E01308,2026-04-21,2026-05-10,Compensation,Voluntary
+E01311,2024-08-27,2024-09-27,Compensation,Voluntary
+E01312,2023-06-16,2023-07-03,Work-life balance,Voluntary
+E01314,2023-06-05,2023-06-27,Better opportunity,Voluntary
+E01315,2025-07-23,2025-08-16,Performance,Involuntary
+E01318,2025-06-02,2025-07-16,Compensation,Voluntary
+E01319,2026-04-02,2026-05-15,Career growth,Voluntary
+E01320,2024-03-27,2024-04-08,Compensation,Voluntary
+E01321,2023-02-19,2023-03-08,Performance,Involuntary
+E01323,2023-01-10,2023-02-08,Compensation,Voluntary
+E01324,2023-01-07,2023-02-07,Compensation,Voluntary
+E01325,2023-02-23,2023-03-09,Career growth,Voluntary
+E01326,2024-04-26,2024-05-29,Performance,Involuntary
+E01328,2025-08-24,2025-09-18,Career growth,Voluntary
+E01329,2023-06-21,2023-07-24,Relocation,Voluntary
+E01330,2024-08-12,2024-09-01,Work-life balance,Voluntary
+E01332,2023-05-02,2023-05-25,Career growth,Voluntary
+E01333,2023-03-22,2023-04-01,Better opportunity,Voluntary
+E01335,2025-11-17,2025-12-10,Relocation,Voluntary
+E01336,2023-03-05,2023-03-15,Better opportunity,Voluntary
+E01337,2026-08-22,2026-09-11,Career growth,Voluntary
+E01339,2026-03-03,2026-03-27,Work-life balance,Voluntary
+E01340,2023-06-18,2023-07-08,Redundancy,Involuntary
+E01341,2024-05-14,2024-06-20,Better opportunity,Voluntary
+E01342,2025-12-23,2026-01-03,Redundancy,Involuntary
+E01343,2023-01-26,2023-02-15,Work-life balance,Voluntary
+E01346,2023-03-11,2023-03-28,Compensation,Voluntary
+E01348,2025-08-23,2025-10-02,Work-life balance,Voluntary
+E01350,2023-12-29,2024-02-10,Better opportunity,Voluntary
+E01351,2023-05-29,2023-06-25,Better opportunity,Voluntary
+E01352,2024-04-19,2024-05-12,Better opportunity,Voluntary
+E01355,2024-03-15,2024-04-22,Compensation,Voluntary
+E01358,2024-07-16,2024-08-04,Compensation,Voluntary
+E01359,2025-12-05,2026-01-06,Work-life balance,Voluntary
+E01361,2023-06-21,2023-07-07,Performance,Involuntary
+E01363,2026-07-29,2026-08-16,Career growth,Voluntary
+E01364,2023-04-06,2023-04-28,Better opportunity,Voluntary
+E01367,2024-03-05,2024-04-07,Compensation,Voluntary
+E01369,2023-05-27,2023-06-29,Compensation,Voluntary
+E01370,2024-07-28,2024-08-22,Career growth,Voluntary
+E01371,2023-07-20,2023-07-31,Better opportunity,Voluntary
+E01372,2024-09-28,2024-11-07,Work-life balance,Voluntary
+E01375,2023-07-07,2023-08-07,Career growth,Voluntary
+E01383,2024-10-05,2024-11-10,Compensation,Voluntary
+E01385,2024-11-07,2024-11-19,Performance,Involuntary
+E01387,2022-12-22,2023-01-24,Performance,Involuntary
+E01389,2024-04-02,2024-04-30,Compensation,Voluntary
+E01390,2024-02-01,2024-03-10,Performance,Involuntary
+E01395,2023-02-18,2023-03-30,Work-life balance,Voluntary
+E01396,2022-12-09,2023-01-11,Career growth,Voluntary
+E01399,2023-02-11,2023-03-09,Career growth,Voluntary
+E01401,2023-11-17,2023-12-24,Redundancy,Involuntary
+E01402,2023-10-15,2023-11-22,Career growth,Voluntary
+E01405,2025-03-04,2025-03-16,Better opportunity,Voluntary
+E01409,2023-02-13,2023-03-09,Better opportunity,Voluntary
+E01411,2024-12-27,2025-01-24,Redundancy,Involuntary
+E01418,2023-12-31,2024-01-12,Relocation,Voluntary
+E01420,2026-05-03,2026-06-05,Career growth,Voluntary
+E01425,2023-09-17,2023-10-30,Better opportunity,Voluntary
+E01426,2023-09-22,2023-10-16,Better opportunity,Voluntary
+E01430,2023-06-13,2023-07-01,Career growth,Voluntary
+E01435,2026-03-01,2026-04-03,Work-life balance,Voluntary
+E01439,2025-03-29,2025-04-16,Career growth,Voluntary
+E01441,2025-11-12,2025-12-19,Compensation,Voluntary
+E01442,2023-02-08,2023-03-07,Performance,Involuntary
+E01443,2026-08-01,2026-08-14,Career growth,Voluntary
+E01445,2023-06-24,2023-07-14,Better opportunity,Voluntary
+E01447,2024-09-12,2024-10-23,Better opportunity,Voluntary
+E01449,2024-07-01,2024-07-27,Redundancy,Involuntary
+E01450,2023-10-24,2023-12-05,Redundancy,Involuntary
+E01451,2025-09-27,2025-10-11,Career growth,Voluntary
+E01453,2025-09-19,2025-10-28,Career growth,Voluntary
+E01456,2023-02-24,2023-03-27,Relocation,Voluntary
+E01461,2024-06-07,2024-07-15,Work-life balance,Voluntary
+E01464,2023-06-14,2023-07-24,Career growth,Voluntary
+E01465,2025-03-07,2025-03-29,Compensation,Voluntary
+E01467,2025-08-30,2025-09-30,Better opportunity,Voluntary
+E01468,2026-10-18,2026-10-28,Career growth,Voluntary
+E01470,2026-10-29,2026-11-30,Performance,Involuntary
+E01473,2024-09-15,2024-10-27,Redundancy,Involuntary
+E01474,2023-05-23,2023-06-29,Redundancy,Involuntary
+E01483,2023-12-27,2024-01-28,Compensation,Voluntary
+E01484,2023-10-25,2023-11-22,Better opportunity,Voluntary
+E01485,2023-05-07,2023-06-12,Better opportunity,Voluntary
+E01488,2024-01-08,2024-01-21,Career growth,Voluntary
+E01491,2023-12-27,2024-01-26,Career growth,Voluntary
+E01493,2023-01-31,2023-03-08,Better opportunity,Voluntary
+E01499,2023-06-10,2023-07-13,Better opportunity,Voluntary
+E01500,2024-01-02,2024-01-18,Performance,Involuntary
+E01503,2024-06-06,2024-06-21,Work-life balance,Voluntary
+E01505,2026-03-01,2026-03-17,Better opportunity,Voluntary
+E01506,2023-05-01,2023-06-11,Performance,Involuntary
+E01509,2024-07-25,2024-09-04,Compensation,Voluntary
+E01510,2023-08-20,2023-09-03,Better opportunity,Voluntary
+E01512,2024-08-12,2024-09-03,Better opportunity,Voluntary
+E01515,2023-09-06,2023-10-16,Better opportunity,Voluntary
+E01516,2026-07-22,2026-08-01,Better opportunity,Voluntary
+E01517,2024-08-25,2024-09-15,Better opportunity,Voluntary
+E01520,2025-12-30,2026-01-27,Redundancy,Involuntary
+E01521,2023-12-04,2024-01-10,Compensation,Voluntary
+E01522,2023-08-13,2023-09-24,Work-life balance,Voluntary
+E01523,2023-11-03,2023-12-15,Better opportunity,Voluntary
+E01524,2023-08-15,2023-09-24,Better opportunity,Voluntary
+E01526,2024-05-16,2024-06-24,Work-life balance,Voluntary
+E01527,2024-11-03,2024-12-10,Career growth,Voluntary
+E01530,2025-02-25,2025-03-07,Career growth,Voluntary
+E01531,2023-03-05,2023-04-07,Redundancy,Involuntary
+E01532,2026-04-19,2026-05-17,Redundancy,Involuntary
+E01534,2023-06-03,2023-06-27,Better opportunity,Voluntary
+E01536,2023-06-24,2023-07-18,Compensation,Voluntary
+E01539,2025-03-16,2025-04-08,Compensation,Voluntary
+E01542,2026-05-19,2026-06-16,Performance,Involuntary
+E01546,2023-05-14,2023-06-15,Compensation,Voluntary
+E01548,2023-05-14,2023-06-08,Better opportunity,Voluntary
+E01554,2025-03-27,2025-04-17,Career growth,Voluntary
+E01556,2023-02-01,2023-02-19,Redundancy,Involuntary
+E01557,2023-04-12,2023-05-02,Work-life balance,Voluntary
+E01558,2023-03-10,2023-03-30,Relocation,Voluntary
+E01561,2025-04-18,2025-05-19,Better opportunity,Voluntary
+E01563,2022-11-28,2023-01-10,Performance,Involuntary
+E01565,2023-06-11,2023-07-11,Compensation,Voluntary
+E01569,2023-01-08,2023-01-20,Relocation,Voluntary
+E01570,2023-10-13,2023-11-12,Compensation,Voluntary
+E01572,2026-04-06,2026-05-16,Performance,Involuntary
+E01575,2025-12-16,2026-01-12,Performance,Involuntary
+E01576,2024-07-11,2024-07-29,Compensation,Voluntary
+E01578,2023-01-23,2023-02-21,Career growth,Voluntary
+E01580,2023-03-18,2023-04-05,Better opportunity,Voluntary
+E01583,2023-09-12,2023-10-13,Career growth,Voluntary
+E01585,2024-12-21,2025-01-05,Better opportunity,Voluntary
+E01586,2026-07-24,2026-08-18,Career growth,Voluntary
+E01587,2026-10-06,2026-11-03,Better opportunity,Voluntary
+E01588,2023-01-19,2023-02-17,Compensation,Voluntary
+E01590,2024-02-04,2024-03-17,Work-life balance,Voluntary
+E01593,2025-07-27,2025-08-19,Better opportunity,Voluntary
+E01594,2024-08-26,2024-09-10,Better opportunity,Voluntary
+E01595,2023-10-12,2023-10-29,Career growth,Voluntary
+E01597,2023-09-05,2023-10-06,Better opportunity,Voluntary
+E01598,2024-03-22,2024-04-03,Better opportunity,Voluntary
+E01601,2023-02-23,2023-03-12,Better opportunity,Voluntary
+E01602,2023-09-05,2023-09-24,Better opportunity,Voluntary
+E01603,2023-07-28,2023-09-09,Career growth,Voluntary
+E01609,2025-03-30,2025-04-23,Career growth,Voluntary
+E01612,2023-11-01,2023-11-12,Compensation,Voluntary
+E01613,2026-09-23,2026-10-30,Career growth,Voluntary
+E01614,2024-01-18,2024-02-01,Better opportunity,Voluntary
+E01616,2025-06-21,2025-07-31,Relocation,Voluntary
+E01618,2023-02-23,2023-03-20,Compensation,Voluntary
+E01619,2025-04-21,2025-05-10,Performance,Involuntary
+E01621,2024-12-12,2025-01-25,Work-life balance,Voluntary
+E01622,2023-05-14,2023-06-17,Relocation,Voluntary
+E01624,2025-07-24,2025-08-17,Relocation,Voluntary
+E01625,2022-12-28,31/01/2023,Career growth,Voluntary
+E01626,2025-07-20,2025-07-31,Redundancy,Involuntary
+E01627,2023-01-06,2023-02-14,Better opportunity,Voluntary
+E01628,2023-07-09,2023-08-10,Better opportunity,Voluntary
+E01630,2023-07-12,2023-07-26,Better opportunity,Voluntary
+E01632,2026-07-31,2026-09-03,Better opportunity,Voluntary
+E01633,2026-02-08,2026-03-10,Performance,Involuntary
+E01634,2026-04-08,2026-05-05,Performance,Involuntary
+E01639,2026-03-19,2026-04-19,Compensation,Voluntary
+E01641,2022-12-18,2023-01-06,Performance,Involuntary
+E01643,2026-06-14,2026-07-27,Career growth,Voluntary
+E01645,2025-02-13,2025-03-01,Redundancy,Involuntary
+E01646,2023-04-04,2023-04-15,Work-life balance,Voluntary
+E01650,2026-07-15,2026-08-20,Better opportunity,Voluntary
+E01651,2026-10-08,2026-10-21,Better opportunity,Voluntary
+E01654,2024-05-26,2024-06-07,Relocation,Voluntary
+E01655,2023-05-15,2023-06-18,Compensation,Voluntary
+E01658,2025-03-24,2025-05-07,Career growth,Voluntary
+E01659,2023-12-05,2023-12-21,Relocation,Voluntary
+E01660,2024-06-08,2024-07-01,Redundancy,Involuntary
+E01662,2024-12-12,2025-01-16,Performance,Involuntary
+E01664,2026-06-17,2026-07-19,Work-life balance,Voluntary
+E01665,2025-06-11,2025-07-16,Better opportunity,Voluntary
+E01666,2023-10-13,2023-11-02,Work-life balance,Voluntary
+E01669,2023-03-23,2023-04-02,Compensation,Voluntary
+E01670,2024-10-09,2024-11-06,Redundancy,Involuntary
+E01673,2024-07-23,2024-08-12,Work-life balance,Voluntary
+E01674,2023-07-11,2023-07-24,Redundancy,Involuntary
+E01677,2023-04-26,2023-05-15,Redundancy,Involuntary
+E01679,2023-07-06,2023-08-08,Career growth,Voluntary
+E01681,2024-08-12,2024-08-22,Better opportunity,Voluntary
+E01683,2025-01-03,2025-01-23,Better opportunity,Voluntary
+E01684,2023-08-27,2023-10-09,Relocation,Voluntary
+E01687,2023-03-27,2023-04-13,Compensation,Voluntary
+E01690,2024-03-12,2024-04-13,Better opportunity,Voluntary
+E01692,2023-01-04,2023-02-17,Compensation,Voluntary
+E01694,2023-04-28,2023-05-27,Career growth,Voluntary
+E01695,2026-03-14,2026-04-20,Better opportunity,Voluntary
+E01696,2023-11-09,2023-12-08,Career growth,Voluntary
+E01698,2023-10-08,2023-11-11,Work-life balance,Voluntary
+E01702,2022-12-26,2023-02-04,Work-life balance,Voluntary
+E01704,2023-07-21,2023-09-01,Compensation,Voluntary
+E01705,2024-12-24,2025-02-03,Performance,Involuntary
+E01706,2023-07-05,2023-07-16,Career growth,Voluntary
+E01709,2024-05-15,2024-06-26,Better opportunity,Voluntary
+E01710,2026-01-11,2026-02-17,Relocation,Voluntary
+E01714,2026-08-20,2026-09-26,Career growth,Voluntary
+E01715,2023-03-06,2023-04-04,Work-life balance,Voluntary
+E01718,2024-12-07,2025-01-12,Better opportunity,Voluntary
+E01719,2024-06-15,2024-07-09,Career growth,Voluntary
+E01725,2023-10-20,2023-11-30,Redundancy,Involuntary
+E01727,2023-03-19,2023-04-03,Compensation,Voluntary
+E01728,2024-11-23,2024-12-29,Career growth,Voluntary
+E01729,2023-04-26,2023-05-25,Performance,Involuntary
+E01732,2025-05-30,2025-06-26,Compensation,Voluntary
+E01734,2023-02-26,2023-03-20,Redundancy,Involuntary
+E01735,2025-12-04,2026-01-11,Redundancy,Involuntary
+E01736,2025-04-21,2025-05-24,Performance,Involuntary
+E01740,2023-11-11,2023-12-06,Redundancy,Involuntary
+E01741,2023-10-12,2023-10-26,Better opportunity,Voluntary
+E01742,2024-09-26,2024-11-04,Work-life balance,Voluntary
+E01743,2023-03-30,2023-04-19,Career growth,Voluntary
+E01745,2023-02-17,01/03/2023,Career growth,Voluntary
+E01746,2025-07-05,2025-07-21,Better opportunity,Voluntary
+E01749,2024-04-30,2024-05-18,Career growth,Voluntary
+E01750,2026-05-31,2026-07-13,Compensation,Voluntary
+E01755,2023-07-04,2023-07-31,Better opportunity,Voluntary
+E01756,2023-09-06,2023-09-22,Performance,Involuntary
+E01757,2025-10-12,2025-11-08,Redundancy,Involuntary
+E01758,2024-08-15,2024-09-02,Redundancy,Involuntary
+E01759,2023-06-02,2023-06-17,Work-life balance,Voluntary
+E01761,2023-02-11,2023-03-26,Compensation,Voluntary
+E01764,2023-09-22,2023-10-07,Better opportunity,Voluntary
+E01768,2024-11-30,2025-01-08,Career growth,Voluntary
+E01771,2026-08-22,2026-09-18,Work-life balance,Voluntary
+E01774,2023-05-08,2023-06-05,Better opportunity,Voluntary
+E01777,2025-05-23,2025-06-29,Compensation,Voluntary
+E01778,2024-09-04,2024-09-28,Career growth,Voluntary
+E01779,2025-07-24,2025-08-06,Work-life balance,Voluntary
+E01781,2026-09-05,2026-10-05,Career growth,Voluntary
+E01782,2023-04-13,2023-05-15,Career growth,Voluntary
+E01783,2026-03-02,2026-04-11,Compensation,Voluntary
+E01784,2023-04-02,2023-04-23,Better opportunity,Voluntary
+E01786,2024-04-22,2024-05-12,Compensation,Voluntary
+E01787,2023-03-11,2023-04-06,Compensation,Voluntary
+E01789,2025-04-25,2025-06-01,Better opportunity,Voluntary
+E01790,2024-04-05,2024-04-29,Relocation,Voluntary
+E01792,2023-11-30,2023-12-24,Performance,Involuntary
+E01793,2024-08-19,2024-09-14,Work-life balance,Voluntary
+E01794,2025-11-18,2025-12-25,Career growth,Voluntary
+E01795,2023-08-23,2023-09-10,Career growth,Voluntary
+E01796,2023-05-27,2023-06-17,Career growth,Voluntary
+E01797,2025-10-16,2025-10-29,Better opportunity,Voluntary
+E01798,2025-03-07,2025-03-27,Relocation,Voluntary
+E01799,2026-05-21,2026-06-11,Work-life balance,Voluntary
+E01800,2025-10-11,2025-11-11,Performance,Involuntary
+E01801,2023-09-08,2023-10-20,Compensation,Voluntary
+E01803,2024-04-13,2024-05-17,Performance,Involuntary
+E01805,2025-08-07,2025-09-12,Relocation,Voluntary
+E01806,2024-12-16,2025-01-08,Compensation,Voluntary
+E01809,2026-07-16,2026-08-27,Better opportunity,Voluntary
+E01811,2025-06-25,2025-07-08,Career growth,Voluntary
+E01812,2024-03-06,2024-03-19,Performance,Involuntary
+E01815,2023-09-07,2023-09-22,Better opportunity,Voluntary
+E01816,2024-10-18,2024-10-31,Performance,Involuntary
+E01819,2026-02-21,2026-04-02,Career growth,Voluntary
+E01821,2023-05-01,2023-06-11,Career growth,Voluntary
+E01822,2025-07-07,2025-07-24,Career growth,Voluntary
+E01823,2023-11-17,2023-12-08,Better opportunity,Voluntary
+E01830,2023-05-16,2023-06-23,Compensation,Voluntary
+E01832,2023-05-22,2023-06-15,Career growth,Voluntary
+E01833,2025-09-05,2025-10-18,Redundancy,Involuntary
+E01835,2024-08-27,2024-09-26,Redundancy,Involuntary
+E01836,2023-05-14,2023-06-13,Relocation,Voluntary
+E01838,2024-03-01,2024-03-30,Relocation,Voluntary
+E01840,2023-11-26,2023-12-30,Better opportunity,Voluntary
+E01841,2023-08-24,2023-09-07,Better opportunity,Voluntary
+E01842,2025-10-17,2025-11-15,Better opportunity,Voluntary
+E01847,2024-09-26,2024-10-14,Work-life balance,Voluntary
+E01852,2026-10-29,2026-11-15,Compensation,Voluntary
+E01854,2023-12-30,2024-02-12,Work-life balance,Voluntary
+E01855,2025-03-11,2025-04-13,Work-life balance,Voluntary
+E01856,2023-07-10,2023-08-13,Work-life balance,Voluntary
+E01858,2024-10-14,2024-11-12,Better opportunity,Voluntary
+E01859,2026-03-25,2026-04-28,Compensation,Voluntary
+E01861,2026-07-27,2026-08-21,Relocation,Voluntary
+E01862,2024-07-14,2024-08-02,Compensation,Voluntary
+E01864,2024-11-30,2024-12-23,Work-life balance,Voluntary
+E01866,2023-09-07,2023-09-28,Performance,Involuntary
+E01868,2024-01-06,2024-01-20,Better opportunity,Voluntary
+E01869,2023-12-11,2023-12-29,Career growth,Voluntary
+E01871,2023-10-06,2023-11-06,Compensation,Voluntary
+E01873,2023-08-13,2023-09-25,Performance,Involuntary
+E01874,2024-08-11,2024-08-22,Work-life balance,Voluntary
+E01875,2025-09-30,2025-10-23,Performance,Involuntary
+E01876,2026-04-03,2026-05-05,Career growth,Voluntary
+E01878,2023-08-07,2023-09-07,Redundancy,Involuntary
+E01879,2025-07-16,2025-08-06,Career growth,Voluntary
+E01881,2023-08-22,2023-09-01,Performance,Involuntary
+E01883,2025-01-01,2025-02-07,Better opportunity,Voluntary
+E01886,2024-03-31,2024-04-27,Performance,Involuntary
+E01888,2025-07-28,2025-08-21,Work-life balance,Voluntary
+E01892,2023-10-27,2023-11-08,Performance,Involuntary
+E01893,2025-09-22,2025-11-03,Work-life balance,Voluntary
+E01894,2024-11-19,15/12/2024,Career growth,Voluntary
+E01897,2025-08-18,2025-09-03,Relocation,Voluntary
+E01899,2023-07-17,2023-08-22,Relocation,Voluntary
+E01902,2023-12-20,2024-01-18,Performance,Involuntary
+E01904,2023-05-31,2023-07-04,Better opportunity,Voluntary
+E01907,2024-03-20,2024-04-25,Work-life balance,Voluntary
+E01908,2023-08-14,2023-09-25,Compensation,Voluntary
+E01909,2024-08-30,2024-09-29,Better opportunity,Voluntary
+E01911,2025-10-25,2025-11-30,Better opportunity,Voluntary
+E01919,2025-02-21,2025-03-21,Performance,Involuntary
+E01920,2024-11-27,2024-12-12,Better opportunity,Voluntary
+E01921,2024-01-07,2024-02-02,Performance,Involuntary
+E01923,2025-03-08,2025-03-27,Better opportunity,Voluntary
+E01925,2024-02-27,2024-04-09,Work-life balance,Voluntary
+E01927,2023-08-04,2023-08-20,Performance,Involuntary
+E01929,2023-06-10,2023-07-05,Better opportunity,Voluntary
+E01931,2023-12-22,2024-01-26,Better opportunity,Voluntary
+E01932,2024-01-19,2024-02-23,Compensation,Voluntary
+E01934,2026-05-21,2026-06-03,Compensation,Voluntary
+E01936,2026-02-22,2026-03-12,Compensation,Voluntary
+E01938,2024-05-18,2024-06-03,Compensation,Voluntary
+E01939,2026-08-26,2026-10-04,Career growth,Voluntary
+E01945,2024-02-26,2024-04-06,Career growth,Voluntary
+E01946,2024-05-10,2024-05-25,Work-life balance,Voluntary
+E01947,2023-12-28,2024-01-10,Redundancy,Involuntary
+E01948,2026-04-01,2026-05-04,Compensation,Voluntary
+E01949,2024-02-20,2024-03-10,Compensation,Voluntary
+E01951,2024-10-12,2024-11-22,Compensation,Voluntary
+E01954,2024-09-01,2024-10-06,Better opportunity,Voluntary
+E01955,2023-10-28,2023-11-11,Career growth,Voluntary
+E01959,2023-10-29,27/11/2023,Better opportunity,Voluntary
+E01960,2023-11-01,2023-11-19,Performance,Involuntary
+E01962,2025-02-22,2025-03-29,Compensation,Voluntary
+E01963,2023-10-04,2023-10-15,Compensation,Voluntary
+E01965,2023-08-06,2023-09-15,Compensation,Voluntary
+E01970,2026-09-23,2026-10-08,Better opportunity,Voluntary
+E01971,2024-02-21,2024-03-25,Compensation,Voluntary
+E01972,2025-10-29,2025-12-11,Better opportunity,Voluntary
+E01974,2025-09-27,2025-10-17,Compensation,Voluntary
+E01976,2025-04-09,2025-05-12,Career growth,Voluntary
+E01978,2024-06-11,2024-07-02,Compensation,Voluntary
+E01983,2023-11-12,2023-12-09,Redundancy,Involuntary
+E01985,2023-09-06,2023-10-05,Performance,Involuntary
+E01992,2023-08-27,2023-09-15,Performance,Involuntary
+E01994,2025-11-03,2025-12-12,Relocation,Voluntary
+E01995,2023-08-13,2023-09-10,Better opportunity,Voluntary
+E01998,2026-02-20,2026-03-23,Relocation,Voluntary
+E01999,2024-06-27,2024-07-25,Compensation,Voluntary
+E02002,2024-12-23,2025-01-04,Work-life balance,Voluntary
+E02003,2025-01-30,2025-03-05,Compensation,Voluntary
+E02006,2024-04-04,2024-04-23,Better opportunity,Voluntary
+E02007,2025-10-09,2025-11-20,Career growth,Voluntary
+E02008,2025-10-24,2025-11-11,Relocation,Voluntary
+E02009,2024-01-02,2024-02-03,Relocation,Voluntary
+E02010,2023-11-30,2023-12-23,Redundancy,Involuntary
+E02011,2025-08-12,2025-08-24,Relocation,Voluntary
+E02014,2024-02-07,2024-02-26,Career growth,Voluntary
+E02015,2024-09-08,2024-09-28,Better opportunity,Voluntary
+E02018,2026-03-17,2026-04-04,Compensation,Voluntary
+E02020,2023-10-24,2023-11-28,Compensation,Voluntary
+E02024,2024-10-29,2024-11-10,Performance,Involuntary
+E02026,2024-04-06,2024-05-18,Compensation,Voluntary
+E02029,2023-10-05,2023-11-04,Compensation,Voluntary
+E02031,2024-11-12,2024-12-04,Career growth,Voluntary
+E02035,2026-01-27,2026-03-02,Better opportunity,Voluntary
+E02038,2024-02-20,2024-03-26,Relocation,Voluntary
+E02040,2023-10-21,2023-11-01,Compensation,Voluntary
+E02042,2024-09-14,2024-10-16,Better opportunity,Voluntary
+E02043,2024-06-27,2024-08-01,Better opportunity,Voluntary
+E02044,2025-08-12,2025-09-21,Performance,Involuntary
+E02048,2026-06-26,2026-07-15,Performance,Involuntary
+E02052,2024-03-31,2024-04-16,Compensation,Voluntary
+E02054,2025-03-28,2025-04-22,Career growth,Voluntary
+E02061,2023-11-24,2024-01-01,Relocation,Voluntary
+E02064,2024-08-20,2024-09-29,Better opportunity,Voluntary
+E02065,2024-08-03,2024-08-13,Career growth,Voluntary
+E02066,2024-01-20,2024-02-08,Better opportunity,Voluntary
+E02067,2024-08-20,2024-09-12,Better opportunity,Voluntary
+E02068,2026-08-02,2026-08-12,Relocation,Voluntary
+E02070,2025-12-29,2026-02-05,Compensation,Voluntary
+E02072,2025-01-21,2025-02-06,Better opportunity,Voluntary
+E02075,2024-03-25,2024-04-18,Compensation,Voluntary
+E02077,2024-10-23,2024-11-13,Compensation,Voluntary
+E02079,2024-09-28,2024-11-06,Redundancy,Involuntary
+E02080,2026-02-02,2026-02-13,Relocation,Voluntary
+E02082,2024-07-01,2024-07-15,Career growth,Voluntary
+E02089,2024-09-16,2024-10-10,Work-life balance,Voluntary
+E02093,2025-06-20,2025-07-29,Compensation,Voluntary
+E02095,2025-06-22,2025-07-20,Work-life balance,Voluntary
+E02096,2023-12-24,2024-02-05,Work-life balance,Voluntary
+E02097,2024-01-22,2024-03-04,Work-life balance,Voluntary
+E02103,2023-11-28,2024-01-07,Compensation,Voluntary
+E02105,2023-12-07,2024-01-17,Career growth,Voluntary
+E02107,2025-11-18,2026-01-01,Compensation,Voluntary
+E02108,2025-03-13,2025-04-09,Career growth,Voluntary
+E02109,2024-03-15,2024-04-21,Career growth,Voluntary
+E02110,2024-04-02,2024-05-13,Compensation,Voluntary
+E02111,2024-07-26,2024-09-01,Compensation,Voluntary
+E02112,2024-01-29,2024-02-14,Compensation,Voluntary
+E02113,2023-12-30,2024-01-25,Career growth,Voluntary
+E02114,2025-09-21,2025-10-14,Relocation,Voluntary
+E02119,2023-12-12,2024-01-12,Better opportunity,Voluntary
+E02123,2024-04-21,2024-05-01,Compensation,Voluntary
+E02124,2024-05-30,2024-06-17,Better opportunity,Voluntary
+E02125,2026-05-25,2026-06-24,Better opportunity,Voluntary
+E02129,2024-03-30,2024-04-15,Career growth,Voluntary
+E02130,2024-07-25,2024-08-27,Better opportunity,Voluntary
+E02132,2026-02-27,2026-04-08,Career growth,Voluntary
+E02133,2025-05-10,2025-06-08,Career growth,Voluntary
+E02134,2025-11-19,2025-12-28,Career growth,Voluntary
+E02136,2026-10-12,2026-11-06,Compensation,Voluntary
+E02137,2025-12-12,2025-12-22,Better opportunity,Voluntary
+E02139,2025-06-01,2025-07-14,Redundancy,Involuntary
+E02141,2026-05-11,2026-06-23,Redundancy,Involuntary
+E02144,2025-12-15,2025-12-27,Work-life balance,Voluntary
+E02145,2024-06-01,2024-06-18,Work-life balance,Voluntary
+E02146,2025-05-01,2025-05-30,Redundancy,Involuntary
+E02148,2024-12-21,2025-01-15,Career growth,Voluntary
+E02153,2024-12-01,2024-12-30,Compensation,Voluntary
+E02155,2024-04-28,2024-05-19,Compensation,Voluntary
+E02160,2024-06-30,2024-07-31,Work-life balance,Voluntary
+E02163,2026-04-07,2026-05-20,Better opportunity,Voluntary
+E02165,2025-09-08,2025-10-01,Compensation,Voluntary
+E02167,2024-06-15,2024-07-04,Work-life balance,Voluntary
+E02169,2026-06-17,2026-07-07,Better opportunity,Voluntary
+E02172,2024-03-05,2024-04-18,Compensation,Voluntary
+E02173,2025-04-27,2025-05-27,Better opportunity,Voluntary
+E02174,2025-10-31,2025-11-10,Work-life balance,Voluntary
+E02176,2026-11-05,2026-11-26,Compensation,Voluntary
+E02181,2025-12-11,2025-12-23,Better opportunity,Voluntary
+E02182,2025-01-05,2025-01-23,Work-life balance,Voluntary
+E02183,2025-07-25,2025-08-19,Career growth,Voluntary
+E02187,2026-05-09,2026-06-19,Work-life balance,Voluntary
+E02189,2024-11-30,2024-12-27,Better opportunity,Voluntary
+E02190,2024-09-09,2024-09-25,Relocation,Voluntary
+E02192,2024-10-07,2024-10-26,Better opportunity,Voluntary
+E02194,2025-06-24,2025-07-22,Redundancy,Involuntary
+E02198,2024-03-06,2024-03-28,Better opportunity,Voluntary
+E02199,2026-04-28,2026-06-05,Redundancy,Involuntary
+E02200,2025-10-14,2025-11-14,Better opportunity,Voluntary
+E02202,2024-11-09,2024-12-09,Compensation,Voluntary
+E02209,2024-05-09,2024-06-21,Compensation,Voluntary
+E02210,2025-11-04,2025-11-22,Compensation,Voluntary
+E02213,2026-03-27,2026-04-08,Work-life balance,Voluntary
+E02216,2024-10-01,2024-10-27,Compensation,Voluntary
+E02218,2024-11-08,2024-12-15,Work-life balance,Voluntary
+E02221,2024-10-28,2024-11-09,Work-life balance,Voluntary
+E02223,2024-06-13,2024-07-26,Better opportunity,Voluntary
+E02224,2026-10-23,2026-11-05,Performance,Involuntary
+E02226,2026-06-17,2026-07-29,Compensation,Voluntary
+E02229,2024-03-02,2024-04-08,Compensation,Voluntary
+E02233,2024-11-07,2024-11-22,Career growth,Voluntary
+E02235,2025-06-14,02/07/2025,Redundancy,Involuntary
+E02236,2024-10-08,2024-11-05,Better opportunity,Voluntary
+E02240,2024-11-29,2024-12-17,Performance,Involuntary
+E02242,2025-07-07,2025-07-26,Performance,Involuntary
+E02245,2025-11-21,2025-12-27,Performance,Involuntary
+E02251,2025-04-08,2025-04-23,Work-life balance,Voluntary
+E02254,2025-09-30,2025-11-09,Work-life balance,Voluntary
+E02258,2024-07-01,12/07/2024,Better opportunity,Voluntary
+E02261,2026-01-02,2026-01-12,Retirement,Voluntary
+E02262,2025-07-23,2025-08-02,Performance,Involuntary
+E02263,2025-02-27,2025-03-31,Better opportunity,Voluntary
+E02264,2024-07-13,2024-08-10,Better opportunity,Voluntary
+E02268,2024-10-18,2024-11-18,Better opportunity,Voluntary
+E02269,2026-11-07,2026-11-25,Work-life balance,Voluntary
+E02274,2024-07-21,2024-08-07,Performance,Involuntary
+E02276,2024-11-14,2024-12-09,Compensation,Voluntary
+E02284,2026-07-09,2026-07-21,Work-life balance,Voluntary
+E02288,2024-10-28,2024-11-29,Career growth,Voluntary
+E02289,2026-06-09,2026-07-12,Compensation,Voluntary
+E02291,2024-12-03,2024-12-18,Career growth,Voluntary
+E02293,2025-05-25,2025-06-25,Compensation,Voluntary
+E02296,2026-06-24,2026-07-24,Performance,Involuntary
+E02297,2025-04-04,2025-04-18,Performance,Involuntary
+E02301,2025-04-29,2025-06-10,Career growth,Voluntary
+E02303,2024-12-10,2024-12-23,Redundancy,Involuntary
+E02304,2024-07-05,2024-07-25,Better opportunity,Voluntary
+E02307,2026-09-27,2026-10-10,Compensation,Voluntary
+E02312,2024-12-15,2025-01-01,Redundancy,Involuntary
+E02313,2024-07-05,2024-08-16,Better opportunity,Voluntary
+E02317,2026-07-01,2026-08-08,Performance,Involuntary
+E02318,2024-11-10,2024-12-14,Better opportunity,Voluntary
+E02320,2026-04-11,2026-04-24,Better opportunity,Voluntary
+E02321,2026-05-30,2026-06-16,Career growth,Voluntary
+E02325,2026-03-16,2026-04-04,Performance,Involuntary
+E02326,2024-07-06,20/07/2024,Better opportunity,Voluntary
+E02327,2025-10-22,2025-11-02,Career growth,Voluntary
+E02329,2025-05-27,2025-07-05,Relocation,Voluntary
+E02330,2024-10-25,2024-11-07,Better opportunity,Voluntary
+E02336,2025-06-18,2025-07-26,Better opportunity,Voluntary
+E02338,2025-07-23,2025-08-23,Compensation,Voluntary
+E02342,2024-11-30,2025-01-05,Career growth,Voluntary
+E02343,2025-04-16,2025-05-13,Relocation,Voluntary
+E02345,2024-08-21,2024-09-15,Compensation,Voluntary
+E02346,2025-08-15,2025-09-01,Work-life balance,Voluntary
+E02348,2025-09-03,2025-10-01,Career growth,Voluntary
+E02350,2024-11-20,2024-12-06,Compensation,Voluntary
+E02353,2025-11-21,2025-12-14,Compensation,Voluntary
+E02354,2025-03-11,2025-04-19,Compensation,Voluntary
+E02357,2025-01-10,2025-02-16,Performance,Involuntary
+E02358,2025-03-08,2025-04-01,Work-life balance,Voluntary
+E02360,2026-09-20,2026-10-01,Performance,Involuntary
+E02367,2024-08-16,2024-09-01,Career growth,Voluntary
+E02370,2024-09-05,2024-10-16,Redundancy,Involuntary
+E02377,2026-06-20,2026-07-28,Better opportunity,Voluntary
+E02381,2025-01-12,2025-01-24,Performance,Involuntary
+E02382,2024-09-28,2024-10-19,Better opportunity,Voluntary
+E02383,2026-06-13,2026-07-20,Redundancy,Involuntary
+E02384,2025-08-01,2025-08-21,Work-life balance,Voluntary
+E02389,2024-10-15,2024-10-28,Better opportunity,Voluntary
+E02390,2025-01-02,2025-01-26,Career growth,Voluntary
+E02394,2026-04-03,2026-05-01,Compensation,Voluntary
+E02396,2024-12-16,2025-01-29,Performance,Involuntary
+E02397,2026-02-10,2026-03-12,Work-life balance,Voluntary
+E02401,2025-10-23,2025-11-18,Better opportunity,Voluntary
+E02406,2024-10-15,2024-11-04,Performance,Involuntary
+E02410,2024-10-09,2024-11-16,Performance,Involuntary
+E02412,2025-08-02,2025-08-19,Better opportunity,Voluntary
+E02423,2025-01-23,2025-03-03,Relocation,Voluntary
+E02425,2026-05-12,2026-06-19,Work-life balance,Voluntary
+E02426,2026-04-26,2026-06-02,Redundancy,Involuntary
+E02428,2024-12-13,2025-01-07,Better opportunity,Voluntary
+E02434,2025-12-19,2026-01-26,Redundancy,Involuntary
+E02435,2025-06-10,2025-07-15,Performance,Involuntary
+E02436,2026-01-07,2026-02-10,Better opportunity,Voluntary
+E02439,2024-10-02,2024-11-05,Career growth,Voluntary
+E02441,2026-06-05,2026-07-01,Relocation,Voluntary
+E02442,2026-01-26,2026-02-17,Compensation,Voluntary
+E02443,2025-06-11,2025-07-20,Redundancy,Involuntary
+E02446,2026-03-28,2026-04-09,Compensation,Voluntary
+E02447,2026-02-06,2026-03-21,Compensation,Voluntary
+E02448,2025-05-25,2025-06-18,Compensation,Voluntary
+E02451,2026-05-26,2026-06-25,Performance,Involuntary
+E02453,2026-08-06,2026-09-18,Compensation,Voluntary
+E02454,2026-03-04,2026-04-11,Better opportunity,Voluntary
+E02456,2025-06-24,2025-07-27,Better opportunity,Voluntary
+E02459,2026-03-18,2026-04-23,Performance,Involuntary
+E02461,2026-09-01,2026-10-09,Better opportunity,Voluntary
+E02462,2025-09-02,2025-09-15,Career growth,Voluntary
+E02465,2025-11-29,2025-12-21,Compensation,Voluntary
+E02470,2025-03-22,2025-04-21,Compensation,Voluntary
+E02471,2025-09-30,2025-10-18,Career growth,Voluntary
+E02477,2025-03-23,2025-04-14,Compensation,Voluntary
+E02478,2026-09-14,2026-10-27,Career growth,Voluntary
+E02479,2025-05-01,2025-05-20,Better opportunity,Voluntary
+E02480,2025-12-30,2026-01-25,Compensation,Voluntary
+E02481,2025-04-10,2025-05-16,Compensation,Voluntary
+E02482,2026-01-12,2026-01-26,Career growth,Voluntary
+E02495,2025-02-04,2025-02-24,Redundancy,Involuntary
+E02500,2025-06-24,2025-07-22,Compensation,Voluntary
+E02502,2025-04-22,2025-05-19,Performance,Involuntary
+E02505,2025-12-11,2025-12-21,Compensation,Voluntary
+E02506,2025-08-25,2025-09-21,Career growth,Voluntary
+E02508,2026-05-10,2026-05-22,Performance,Involuntary
+E02510,2025-07-17,2025-08-09,Work-life balance,Voluntary
+E02511,2024-12-31,2025-01-25,Compensation,Voluntary
+E02513,2025-10-09,2025-11-22,Relocation,Voluntary
+E02519,2025-09-17,2025-10-11,Better opportunity,Voluntary
+E02521,2025-09-27,2025-10-22,Relocation,Voluntary
+E02526,2026-06-20,2026-07-26,Career growth,Voluntary
+E02527,2025-07-06,2025-07-18,Performance,Involuntary
+E02531,2026-07-26,2026-08-06,Better opportunity,Voluntary
+E02535,2025-05-12,2025-06-14,Work-life balance,Voluntary
+E02539,2025-08-22,2025-10-02,Work-life balance,Voluntary
+E02548,2026-11-03,2026-11-15,Performance,Involuntary
+E02551,2025-07-12,2025-08-01,Compensation,Voluntary
+E02554,2025-03-11,2025-04-19,Better opportunity,Voluntary
+E02555,2026-01-19,2026-02-11,Better opportunity,Voluntary
+E02561,2025-02-15,2025-03-20,Career growth,Voluntary
+E02562,2025-04-29,2025-05-31,Work-life balance,Voluntary
+E02567,2025-04-14,2025-05-12,Better opportunity,Voluntary
+E02568,2025-09-07,2025-09-17,Performance,Involuntary
+E02569,2026-05-31,2026-06-18,Better opportunity,Voluntary
+E02576,2025-02-13,2025-03-04,Career growth,Voluntary
+E02577,2025-03-10,2025-03-26,Performance,Involuntary
+E02580,2025-05-29,2025-06-30,Compensation,Voluntary
+E02584,2025-12-09,2026-01-03,Redundancy,Involuntary
+E02586,2025-05-16,2025-06-27,Redundancy,Involuntary
+E02587,2026-06-20,2026-07-22,Work-life balance,Voluntary
+E02590,2025-12-19,2026-01-17,Better opportunity,Voluntary
+E02596,2025-06-13,2025-07-14,Compensation,Voluntary
+E02599,2025-11-16,2025-11-27,Better opportunity,Voluntary
+E02601,2026-07-18,2026-08-26,Performance,Involuntary
+E02605,2025-09-06,2025-10-14,Better opportunity,Voluntary
+E02613,2026-11-01,2026-11-13,Redundancy,Involuntary
+E02615,2025-05-09,2025-06-19,Work-life balance,Voluntary
+E02617,2026-11-07,2026-11-28,Career growth,Voluntary
+E02618,2026-01-13,2026-02-19,Relocation,Voluntary
+E02619,2025-04-16,2025-04-29,Better opportunity,Voluntary
+E02621,2025-12-15,2025-12-26,Compensation,Voluntary
+E02626,2025-12-17,2026-01-18,Work-life balance,Voluntary
+E02627,2026-05-29,2026-07-10,Better opportunity,Voluntary
+E02628,2025-06-12,2025-06-26,Relocation,Voluntary
+E02632,2025-06-15,2025-07-21,Compensation,Voluntary
+E02637,2025-08-05,2025-08-24,Compensation,Voluntary
+E02639,2025-06-14,2025-07-06,Better opportunity,Voluntary
+E02640,2025-10-09,2025-11-06,Relocation,Voluntary
+E02641,2025-07-20,2025-07-30,Work-life balance,Voluntary
+E02642,2025-12-27,2026-02-06,Career growth,Voluntary
+E02643,2026-01-10,2026-01-26,Career growth,Voluntary
+E02646,2025-12-11,2026-01-20,Performance,Involuntary
+E02648,2026-06-23,2026-08-02,Work-life balance,Voluntary
+E02649,2025-11-08,2025-12-08,Performance,Involuntary
+E02650,2025-09-15,2025-10-17,Career growth,Voluntary
+E02654,2026-02-23,2026-04-08,Work-life balance,Voluntary
+E02657,2025-05-14,2025-06-24,Career growth,Voluntary
+E02661,2026-01-26,2026-03-11,Compensation,Voluntary
+E02662,2025-05-04,2025-05-17,Compensation,Voluntary
+E02668,2026-03-04,2026-04-02,Work-life balance,Voluntary
+E02669,2026-04-05,2026-05-17,Performance,Involuntary
+E02670,2025-07-22,2025-09-01,Better opportunity,Voluntary
+E02676,2025-07-24,2025-08-29,Compensation,Voluntary
+E02684,2025-07-02,2025-07-26,Performance,Involuntary
+E02688,2026-02-20,2026-03-18,Better opportunity,Voluntary
+E02692,2026-04-30,2026-05-10,Career growth,Voluntary
+E02694,2025-08-09,2025-08-30,Career growth,Voluntary
+E02697,2025-05-20,2025-06-27,Compensation,Voluntary
+E02699,2026-08-06,2026-09-08,Better opportunity,Voluntary
+E02702,2026-04-19,2026-05-27,Better opportunity,Voluntary
+E02705,2026-01-03,2026-01-24,Work-life balance,Voluntary
+E02708,2025-11-23,2026-01-05,Compensation,Voluntary
+E02709,2025-06-10,2025-07-11,Better opportunity,Voluntary
+E02714,2025-10-20,2025-11-11,Career growth,Voluntary
+E02716,2025-09-30,2025-10-19,Compensation,Voluntary
+E02721,2026-02-06,2026-02-21,Compensation,Voluntary
+E02722,2026-04-29,2026-05-19,Work-life balance,Voluntary
+E02727,2025-05-26,2025-07-05,Compensation,Voluntary
+E02730,2026-04-11,2026-05-14,Work-life balance,Voluntary
+E02734,2025-06-29,2025-07-12,Redundancy,Involuntary
+E02736,2026-01-08,2026-01-18,Compensation,Voluntary
+E02739,2026-04-29,2026-06-06,Performance,Involuntary
+E02742,2026-07-30,2026-08-17,Work-life balance,Voluntary
+E02748,2025-07-11,2025-08-01,Compensation,Voluntary
+E02749,2025-10-29,2025-11-08,Better opportunity,Voluntary
+E02751,2025-08-01,2025-08-23,Career growth,Voluntary
+E02757,2026-01-28,2026-02-14,Work-life balance,Voluntary
+E02765,2025-11-26,2025-12-19,Work-life balance,Voluntary
+E02766,2025-07-28,2025-09-01,Career growth,Voluntary
+E02779,2026-03-21,2026-04-14,Relocation,Voluntary
+E02781,2025-09-21,2025-10-27,Work-life balance,Voluntary
+E02782,2026-08-11,2026-09-12,Career growth,Voluntary
+E02787,2025-09-04,2025-09-24,Performance,Involuntary
+E02793,2026-03-24,2026-04-30,Career growth,Voluntary
+E02797,2026-05-16,2026-06-10,Compensation,Voluntary
+E02799,2026-04-17,2026-05-06,Relocation,Voluntary
+E02801,2026-04-14,2026-05-18,Better opportunity,Voluntary
+E02802,2025-08-04,2025-09-16,Work-life balance,Voluntary
+E02805,2026-02-07,2026-03-13,Redundancy,Involuntary
+E02813,2026-01-19,2026-02-16,Compensation,Voluntary
+E02814,2026-01-22,2026-02-14,Work-life balance,Voluntary
+E02815,2025-09-28,2025-11-04,Compensation,Voluntary
+E02823,2026-03-22,2026-04-30,Redundancy,Involuntary
+E02826,2026-01-10,2026-02-14,Career growth,Voluntary
+E02831,2026-07-13,2026-08-16,Better opportunity,Voluntary
+E02835,2025-12-31,2026-02-09,Performance,Involuntary
+E02839,2025-11-29,2025-12-25,Performance,Involuntary
+E02844,2025-12-16,2026-01-10,Compensation,Voluntary
+E02845,2026-02-08,2026-03-20,Better opportunity,Voluntary
+E02847,2026-09-05,2026-09-21,Better opportunity,Voluntary
+E02848,2025-12-29,2026-02-07,Work-life balance,Voluntary
+E02850,2026-02-23,2026-04-04,Work-life balance,Voluntary
+E02857,2026-03-08,2026-03-20,Performance,Involuntary
+E02858,2026-04-16,10/05/2026,Compensation,Voluntary
+E02859,2025-11-23,2025-12-27,Work-life balance,Voluntary
+E02862,2025-11-06,2025-11-19,Career growth,Voluntary
+E02863,2026-09-12,2026-10-03,Compensation,Voluntary
+E02865,2026-04-29,2026-06-05,Performance,Involuntary
+E02866,2025-09-30,2025-11-08,Compensation,Voluntary
+E02871,2026-06-02,2026-06-25,Career growth,Voluntary
+E02875,2026-06-02,2026-07-03,Career growth,Voluntary
+E02881,2026-09-19,2026-10-12,Career growth,Voluntary
+E02888,2025-11-11,2025-12-19,Redundancy,Involuntary
+E02892,2026-05-26,2026-07-02,Career growth,Voluntary
+E02893,2026-02-02,2026-02-20,Career growth,Voluntary
+E02894,2025-12-28,2026-01-13,Better opportunity,Voluntary
+E02895,2026-03-27,2026-05-02,Work-life balance,Voluntary
+E02896,2026-08-14,2026-09-24,Performance,Involuntary
+E02898,2026-11-10,2026-11-25,Performance,Involuntary
+E02899,2026-08-27,2026-09-15,Career growth,Voluntary
+E02900,2026-08-26,2026-09-21,Better opportunity,Voluntary
+E02902,2026-07-15,2026-08-10,Career growth,Voluntary
+E02905,2026-02-06,2026-02-17,Better opportunity,Voluntary
+E02911,2026-03-22,2026-04-08,Better opportunity,Voluntary
+E02912,2026-02-10,2026-03-10,Work-life balance,Voluntary
+E02913,2026-05-12,2026-06-06,Compensation,Voluntary
+E02921,2026-10-31,2026-11-19,Work-life balance,Voluntary
+E02923,2026-01-02,2026-02-01,Compensation,Voluntary
+E02927,2026-06-03,2026-06-24,Compensation,Voluntary
+E02930,2026-09-07,2026-10-05,Relocation,Voluntary
+E02933,2026-10-28,2026-11-26,Relocation,Voluntary
+E02938,2026-05-12,2026-05-25,Performance,Involuntary
+E02940,2026-02-19,2026-03-01,Compensation,Voluntary
+E02944,2026-10-28,2026-11-10,Redundancy,Involuntary
+E02945,2026-08-02,2026-08-24,Compensation,Voluntary
+E02953,2026-02-25,2026-04-05,Better opportunity,Voluntary
+E02956,2026-02-03,2026-02-27,Career growth,Voluntary
+E02958,2026-06-10,2026-07-15,Compensation,Voluntary
+E02964,2026-03-23,2026-04-30,Work-life balance,Voluntary
+E02967,2026-05-26,2026-06-07,Relocation,Voluntary
+E02970,2026-01-22,2026-02-05,Compensation,Voluntary
+E02971,2026-04-04,2026-05-03,Compensation,Voluntary
+E02976,2026-03-22,2026-04-30,Better opportunity,Voluntary
+E02980,2026-08-28,2026-09-09,Compensation,Voluntary
+E02981,2026-06-06,2026-07-19,Compensation,Voluntary
+E02985,2026-07-09,2026-08-08,Career growth,Voluntary
+E02988,2026-01-22,2026-03-01,Compensation,Voluntary
+E02989,2026-03-23,2026-04-24,Compensation,Voluntary
+E02995,2026-08-11,2026-09-19,Relocation,Voluntary
+E02999,2026-05-10,2026-06-21,Work-life balance,Voluntary
+E03000,2026-04-04,2026-04-16,Better opportunity,Voluntary
+E03003,2026-10-16,2026-11-01,Relocation,Voluntary
+E03013,2026-06-17,2026-07-09,Compensation,Voluntary
+E03021,2026-04-10,2026-05-22,Relocation,Voluntary
+E03024,2026-06-03,2026-06-26,Better opportunity,Voluntary
+E03025,2026-03-06,2026-04-12,Compensation,Voluntary
+E03029,2026-06-19,2026-07-26,Performance,Involuntary
+E03036,2026-06-29,2026-08-05,Compensation,Voluntary
+E03040,2026-08-13,2026-08-25,Performance,Involuntary
+E03045,2026-08-30,2026-09-13,Compensation,Voluntary
+E03047,2026-08-29,2026-09-12,Performance,Involuntary
+E03054,2026-07-25,2026-08-28,Career growth,Voluntary
+E03058,2026-04-11,2026-05-21,Better opportunity,Voluntary
+E03072,2026-03-30,2026-05-11,Compensation,Voluntary
+E03073,2026-10-30,2026-11-22,Better opportunity,Voluntary
+E03086,2026-04-29,2026-05-09,Performance,Involuntary
+E03089,2026-07-25,2026-08-07,Redundancy,Involuntary
+E03092,2026-10-04,2026-10-20,Career growth,Voluntary
+E03116,2026-05-20,26/06/2026,Redundancy,Involuntary
+E03119,2026-08-01,2026-09-14,Career growth,Voluntary
+E03137,2026-10-12,2026-11-22,Career growth,Voluntary
+E03140,2026-07-21,2026-08-20,Career growth,Voluntary
+E03149,2026-07-05,2026-07-17,Performance,Involuntary
+E03150,2026-07-27,2026-08-06,Compensation,Voluntary
+E03161,2026-07-18,2026-08-29,Compensation,Voluntary
+E03184,2026-07-11,2026-08-20,Better opportunity,Voluntary
+E03185,2026-10-26,2026-11-24,Work-life balance,Voluntary
+E03211,2026-09-07,11/10/2026,Compensation,Voluntary
+E03236,2026-08-15,2026-09-09,Work-life balance,Voluntary
+E01674,2023-07-11,2023-07-24,Redundancy,Involuntary
+E00496,2024-12-11,2024-12-27,Better opportunity,Voluntary
+E01654,2024-05-26,2024-06-07,Relocation,Voluntary
+E01342,2025-12-23,2026-01-03,Redundancy,Involuntary
+E00462,2024-06-05,2024-07-01,Compensation,Voluntary
+E00650,2025-10-02,2025-10-29,Career growth,Voluntary
+E01862,2024-07-14,2024-08-02,Compensation,Voluntary
+E02394,2026-04-03,2026-05-01,Compensation,Voluntary
+E01929,2023-06-10,2023-07-05,Better opportunity,Voluntary
+E01243,2025-01-28,2025-02-20,Better opportunity,Voluntary

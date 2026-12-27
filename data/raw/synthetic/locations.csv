@@ -1,0 +1,8 @@
+location_id,location,country,region
+1,London,United Kingdom,Europe
+2,Dublin,Ireland,Europe
+3,Toronto,Canada,North America
+4,Austin,United States,North America
+5,Dubai,United Arab Emirates,Middle East
+6,Bengaluru,India,Asia
+0,Unknown,Unknown,Unknown

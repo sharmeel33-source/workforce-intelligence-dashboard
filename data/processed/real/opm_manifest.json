@@ -1,0 +1,409 @@
+{
+ "source": "https://data.opm.gov",
+ "agency_code": "SB",
+ "retrieved_utc": "2026-12-27",
+ "files": [
+  {
+   "dataset": "employment",
+   "file_month": 202412,
+   "version": 4,
+   "agency_rows": 8611
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202501,
+   "version": 4,
+   "agency_rows": 8562
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202502,
+   "version": 4,
+   "agency_rows": 8111
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202503,
+   "version": 4,
+   "agency_rows": 8164
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202504,
+   "version": 4,
+   "agency_rows": 7990
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202505,
+   "version": 4,
+   "agency_rows": 7903
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202506,
+   "version": 4,
+   "agency_rows": 7758
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202507,
+   "version": 4,
+   "agency_rows": 7741
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202508,
+   "version": 4,
+   "agency_rows": 7632
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202509,
+   "version": 4,
+   "agency_rows": 7519
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202510,
+   "version": 4,
+   "agency_rows": 6243
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202511,
+   "version": 4,
+   "agency_rows": 5870
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202512,
+   "version": 4,
+   "agency_rows": 5779
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202601,
+   "version": 3,
+   "agency_rows": 5418
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202602,
+   "version": 3,
+   "agency_rows": 5327
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202603,
+   "version": 2,
+   "agency_rows": 5243
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202604,
+   "version": 2,
+   "agency_rows": 5203
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202605,
+   "version": 2,
+   "agency_rows": 5097
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202606,
+   "version": 3,
+   "agency_rows": 5086
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202607,
+   "version": 2,
+   "agency_rows": 5082
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202608,
+   "version": 1,
+   "agency_rows": 5032
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202609,
+   "version": 1,
+   "agency_rows": 4980
+  },
+  {
+   "dataset": "employment",
+   "file_month": 202610,
+   "version": 1,
+   "agency_rows": 4890
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202501,
+   "version": 4,
+   "agency_rows": 177
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202502,
+   "version": 5,
+   "agency_rows": 38
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202503,
+   "version": 5,
+   "agency_rows": 16
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202504,
+   "version": 5,
+   "agency_rows": 8
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202505,
+   "version": 5,
+   "agency_rows": 16
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202506,
+   "version": 5,
+   "agency_rows": 11
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202507,
+   "version": 5,
+   "agency_rows": 10
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202508,
+   "version": 5,
+   "agency_rows": 10
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202509,
+   "version": 5,
+   "agency_rows": 19
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202510,
+   "version": 5,
+   "agency_rows": 34
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202511,
+   "version": 5,
+   "agency_rows": 32
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202512,
+   "version": 4,
+   "agency_rows": 10
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202601,
+   "version": 3,
+   "agency_rows": 52
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202602,
+   "version": 3,
+   "agency_rows": 12
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202603,
+   "version": 2,
+   "agency_rows": 26
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202604,
+   "version": 2,
+   "agency_rows": 13
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202605,
+   "version": 2,
+   "agency_rows": 30
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202606,
+   "version": 4,
+   "agency_rows": 36
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202607,
+   "version": 2,
+   "agency_rows": 49
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202608,
+   "version": 1,
+   "agency_rows": 46
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202609,
+   "version": 1,
+   "agency_rows": 39
+  },
+  {
+   "dataset": "accessions",
+   "file_month": 202610,
+   "version": 1,
+   "agency_rows": 45
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202501,
+   "version": 4,
+   "agency_rows": 358
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202502,
+   "version": 5,
+   "agency_rows": 103
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202503,
+   "version": 5,
+   "agency_rows": 134
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202504,
+   "version": 5,
+   "agency_rows": 200
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202505,
+   "version": 5,
+   "agency_rows": 135
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202506,
+   "version": 5,
+   "agency_rows": 90
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202507,
+   "version": 5,
+   "agency_rows": 48
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202508,
+   "version": 5,
+   "agency_rows": 113
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202509,
+   "version": 5,
+   "agency_rows": 1267
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202510,
+   "version": 5,
+   "agency_rows": 142
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202511,
+   "version": 5,
+   "agency_rows": 307
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202512,
+   "version": 4,
+   "agency_rows": 84
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202601,
+   "version": 3,
+   "agency_rows": 487
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202602,
+   "version": 3,
+   "agency_rows": 169
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202603,
+   "version": 2,
+   "agency_rows": 115
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202604,
+   "version": 2,
+   "agency_rows": 54
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202605,
+   "version": 2,
+   "agency_rows": 119
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202606,
+   "version": 4,
+   "agency_rows": 46
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202607,
+   "version": 2,
+   "agency_rows": 63
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202608,
+   "version": 1,
+   "agency_rows": 72
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202609,
+   "version": 1,
+   "agency_rows": 97
+  },
+  {
+   "dataset": "separations",
+   "file_month": 202610,
+   "version": 1,
+   "agency_rows": 135
+  }
+ ]
+}
