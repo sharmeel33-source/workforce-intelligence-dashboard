@@ -3,7 +3,7 @@
 > **Data notice.** Pages 1-5 use **SYNTHETIC** data about a fictional company. Nothing on them is a finding about real people or a real organisation.
 > Page 6 uses **REAL** public data from OPM (U.S. Small Business Administration). The two are never combined in a KPI.
 
-Author: Mohammed Sharmeel
+Owner and maintainer: Mohammed Sharmeel
 
 ## Business problem
 An HR Director needs to know why people leave, which departments lose the most, and how the workforce is changing.
