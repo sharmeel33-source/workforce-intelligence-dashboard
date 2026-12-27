@@ -1,0 +1,8 @@
+department,avg_headcount,exits,attrition_pct,attrition_rank
+Customer Support,300.5,81,26.96,1
+Sales,316.2,71,22.46,2
+Marketing,165.8,31,18.7,3
+Operations,328.1,55,16.76,4
+Finance,203.8,30,14.72,5
+Human Resources,127.0,16,12.6,6
+Engineering,531.3,55,10.35,7

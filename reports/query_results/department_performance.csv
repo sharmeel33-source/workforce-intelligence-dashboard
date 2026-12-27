@@ -1,0 +1,8 @@
+department,reviews,avg_rating,avg_target_pct,avg_training_hours,position
+Sales,296,3.3,98.5,14.6,Above company
+Engineering,505,3.26,99.2,21.8,Above company
+Operations,312,3.24,97.5,14.9,Above company
+Human Resources,122,3.2,99.2,14.1,At or below company
+Customer Support,287,3.19,97.4,14.0,At or below company
+Finance,195,3.18,97.4,15.2,At or below company
+Marketing,154,3.17,96.9,14.6,At or below company

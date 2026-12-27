@@ -1,0 +1,15 @@
+category,exit_group,separations
+TERMINATION (EXPIRED APPT/OTHER),Other separation,1775
+QUIT,Deferred resignation,1095
+QUIT,Other separation,425
+RETIREMENT - VOLUNTARY,Deferred resignation,320
+RETIREMENT - VOLUNTARY,Other separation,202
+TERMINATION (EXPIRED APPT/OTHER),Deferred resignation,176
+TRANSFER OUT - INDIVIDUAL TRANSFER,Other separation,141
+RETIREMENT - EARLY OUT,Other separation,82
+OTHER SEPARATION,Other separation,57
+RETIREMENT - EARLY OUT,Deferred resignation,15
+RETIREMENT - OTHER,Other separation,11
+REDUCTION IN FORCE (RIF),Other separation,5
+OTHER SEPARATION,Deferred resignation,2
+TRANSFER OUT - INDIVIDUAL TRANSFER,Deferred resignation,2

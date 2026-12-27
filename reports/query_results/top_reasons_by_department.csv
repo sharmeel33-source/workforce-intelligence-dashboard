@@ -1,0 +1,22 @@
+department,position,exit_reason,exits
+Customer Support,1,Compensation,71
+Customer Support,2,Better opportunity,63
+Customer Support,3,Work-life balance,45
+Engineering,1,Better opportunity,72
+Engineering,2,Compensation,46
+Engineering,3,Career growth,41
+Finance,1,Better opportunity,21
+Finance,2,Career growth,19
+Finance,3,Compensation,17
+Human Resources,1,Better opportunity,25
+Human Resources,2,Career growth,16
+Human Resources,3,Compensation,7
+Marketing,1,Career growth,25
+Marketing,2,Compensation,24
+Marketing,3,Better opportunity,20
+Operations,1,Better opportunity,54
+Operations,2,Career growth,50
+Operations,3,Compensation,44
+Sales,1,Compensation,58
+Sales,2,Better opportunity,54
+Sales,3,Career growth,50
