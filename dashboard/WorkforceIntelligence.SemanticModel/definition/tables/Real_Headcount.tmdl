@@ -1,0 +1,66 @@
+/// REAL OPM. One row per employee per monthly snapshot.
+table Real_Headcount
+
+	column month
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: month
+
+	column age_bracket
+		dataType: string
+		summarizeBy: none
+		sourceColumn: age_bracket
+		sortByColumn: age_order
+
+	column age_order
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: age_order
+
+	column service_band
+		dataType: string
+		summarizeBy: none
+		sourceColumn: service_band
+		sortByColumn: service_order
+
+	column service_order
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: service_order
+
+	column service_years
+		dataType: double
+		summarizeBy: none
+		sourceColumn: service_years
+
+	column pay
+		dataType: double
+		summarizeBy: none
+		sourceColumn: pay
+
+	column occupational_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: occupational_group
+
+	column duty_station_state
+		dataType: string
+		summarizeBy: none
+		sourceColumn: duty_station_state
+
+	partition Real_Headcount = m
+		mode: import
+		source =
+				let
+				    Source0 = fnLoadCsv("processed\real\opm_sba_employment.csv.gz"),
+				    Source = Table.RenameColumns(Source0, {{"snapshot_yyyymm", "month"}}),
+				    BlankedRedactedPay = Table.ReplaceValue(Source, "REDACTED", "", Replacer.ReplaceValue, {"annualized_adjusted_basic_pay"}),
+				    Renamed = Table.RenameColumns(BlankedRedactedPay, {{"annualized_adjusted_basic_pay", "pay"}, {"length_of_service_years", "service_years"}}),
+				    NumberColumns = Table.TransformColumns(Renamed, {{"pay", each Number.FromText(_, "en-US")}, {"service_years", each Number.FromText(_, "en-US")}}),
+				    AgeOrder = Table.AddColumn(NumberColumns, "age_order", each if [age_bracket] = "LESS THAN 20" then 0 else try Number.FromText(Text.Start([age_bracket], 2)) otherwise 99),
+				    ServiceBand = Table.AddColumn(AgeOrder, "service_band", each if [service_years] = null then "Unknown" else fnTenureBand([service_years])),
+				    ServiceOrder = Table.AddColumn(ServiceBand, "service_order", each if [service_years] = null then 9 else if [service_years] < 1 then 1 else if [service_years] < 3 then 2 else if [service_years] < 5 then 3 else if [service_years] < 10 then 4 else 5),
+				    Selected = Table.SelectColumns(ServiceOrder, {"month", "age_bracket", "age_order", "service_band", "service_order", "service_years", "pay", "occupational_group", "duty_station_state"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"month", Int64.Type}, {"age_bracket", type text}, {"age_order", Int64.Type}, {"service_band", type text}, {"service_order", Int64.Type}, {"service_years", type number}, {"pay", type number}, {"occupational_group", type text}, {"duty_station_state", type text}}, "en-US")
+				in
+				    Typed

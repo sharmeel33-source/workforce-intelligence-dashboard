@@ -1,0 +1,58 @@
+/// SYNTHETIC. One row per exit.
+table Fact_Exit
+
+	column employee_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: employee_id
+
+	column exit_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: exit_date
+
+	column department_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: department_id
+
+	column location_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: location_id
+
+	column exit_reason
+		dataType: string
+		summarizeBy: none
+		sourceColumn: exit_reason
+
+	column exit_type
+		dataType: string
+		summarizeBy: none
+		sourceColumn: exit_type
+
+	column tenure_years
+		dataType: double
+		summarizeBy: none
+		sourceColumn: tenure_years
+
+	column tenure_band
+		dataType: string
+		summarizeBy: none
+		sourceColumn: tenure_band
+
+	partition Fact_Exit = m
+		mode: import
+		source =
+				let
+				    Leavers = Table.SelectRows(stgEmployees, each [exit_date] <> null),
+				    AddedTenure = Table.AddColumn(Leavers, "tenure_years", each Duration.Days([exit_date] - [hire_date]) / 365.25, type number),
+				    AddedTenureBand = Table.AddColumn(AddedTenure, "tenure_band", each fnTenureBand([tenure_years]), type text),
+				    Selected = Table.SelectColumns(AddedTenureBand, {"employee_id", "exit_date", "department_id", "location_id", "exit_reason", "exit_type", "tenure_years", "tenure_band"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"employee_id", type text}, {"exit_date", type date}, {"department_id", Int64.Type}, {"location_id", Int64.Type}, {"exit_reason", type text}, {"exit_type", type text}, {"tenure_years", type number}, {"tenure_band", type text}}, "en-US")
+				in
+				    Typed

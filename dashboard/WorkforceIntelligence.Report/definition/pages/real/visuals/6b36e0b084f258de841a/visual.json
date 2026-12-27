@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "6b36e0b084f258de841a",
+  "position": {
+    "x": 16,
+    "y": 44,
+    "z": 2,
+    "width": 1060,
+    "height": 52,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Not a normal year: the federal deferred resignation program (pay and benefits to 30 Sep 2025; OPM email, 28 Jan 2025) and SBA's announced 43% workforce reduction (SBA release 25-38, 21 Mar 2025) fall in this period. Sources are listed in the README.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#8A3B12",
+                      "fontWeight": "normal"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

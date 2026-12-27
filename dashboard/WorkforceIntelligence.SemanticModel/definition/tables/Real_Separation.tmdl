@@ -1,0 +1,57 @@
+/// REAL OPM. One row per separation; deferred resignations flagged by drp_indicator.
+table Real_Separation
+
+	column month
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: month
+
+	column separation_category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: separation_category
+
+	column exit_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: exit_group
+
+	column age_bracket
+		dataType: string
+		summarizeBy: none
+		sourceColumn: age_bracket
+		sortByColumn: age_order
+
+	column age_order
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: age_order
+
+	column service_band
+		dataType: string
+		summarizeBy: none
+		sourceColumn: service_band
+
+	column occupational_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: occupational_group
+
+	partition Real_Separation = m
+		mode: import
+		source =
+				let
+				    Source0 = fnLoadCsv("processed\real\opm_sba_separations.csv.gz"),
+				    Renamed0 = Table.RenameColumns(Source0, {{"personnel_action_effective_date_yyyymm", "month"}}),
+				    Source = Table.SelectRows(Renamed0, each Number.FromText([month]) >= 202501),
+				    BlankedRedactedPay = Table.ReplaceValue(Source, "REDACTED", "", Replacer.ReplaceValue, {"annualized_adjusted_basic_pay"}),
+				    Renamed = Table.RenameColumns(BlankedRedactedPay, {{"annualized_adjusted_basic_pay", "pay"}, {"length_of_service_years", "service_years"}}),
+				    NumberColumns = Table.TransformColumns(Renamed, {{"pay", each Number.FromText(_, "en-US")}, {"service_years", each Number.FromText(_, "en-US")}}),
+				    AgeOrder = Table.AddColumn(NumberColumns, "age_order", each if [age_bracket] = "LESS THAN 20" then 0 else try Number.FromText(Text.Start([age_bracket], 2)) otherwise 99),
+				    ServiceBand = Table.AddColumn(AgeOrder, "service_band", each if [service_years] = null then "Unknown" else fnTenureBand([service_years])),
+				    ServiceOrder = Table.AddColumn(ServiceBand, "service_order", each if [service_years] = null then 9 else if [service_years] < 1 then 1 else if [service_years] < 3 then 2 else if [service_years] < 5 then 3 else if [service_years] < 10 then 4 else 5)
+				    ,ExitGroup = Table.AddColumn(ServiceOrder, "exit_group", each if [drp_indicator] = "Y" then "Deferred resignation" else "Other separation"),
+				    Selected = Table.SelectColumns(ExitGroup, {"month", "separation_category", "exit_group", "age_bracket", "age_order", "service_band", "occupational_group"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"month", Int64.Type}, {"separation_category", type text}, {"exit_group", type text}, {"age_bracket", type text}, {"age_order", Int64.Type}, {"service_band", type text}, {"occupational_group", type text}}, "en-US")
+				in
+				    Typed

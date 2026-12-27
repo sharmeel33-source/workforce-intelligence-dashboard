@@ -1,0 +1,58 @@
+/// SYNTHETIC. Monthly attendance per employee (yearly files appended).
+table Fact_Attendance
+
+	column employee_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: employee_id
+
+	column month_end
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: month_end
+
+	column department_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: department_id
+
+	column location_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: location_id
+
+	column working_days
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: working_days
+
+	column absence_days
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: absence_days
+
+	column leave_days
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: leave_days
+
+	partition Fact_Attendance = m
+		mode: import
+		source =
+				let
+				    Years = {Date.Year(StartDate) .. Date.Year(EndDate)},
+				    AppendedYears = Table.Combine(List.Transform(Years, each fnLoadCsv("raw\synthetic\attendance_" & Text.From(_) & ".csv"))),
+				    RemovedDuplicateRows = Table.Distinct(AppendedYears),
+				    ParsedDate = Table.TransformColumns(RemovedDuplicateRows, {{"month_end", fnParseDate, type date}}),
+				    Numbers = Table.TransformColumns(ParsedDate, {{"working_days", each Number.FromText(_, "en-US")}, {"absence_days", each Number.FromText(_, "en-US")}, {"leave_days", each Number.FromText(_, "en-US")}}),
+				    BlankedImpossibleAbsence = Table.ReplaceValue(Numbers, each [absence_days], each if [absence_days] <> null and [absence_days] > [working_days] then null else [absence_days], Replacer.ReplaceValue, {"absence_days"}),
+				    MergedEmployees = Table.NestedJoin(BlankedImpossibleAbsence, {"employee_id"}, Table.Buffer(stgEmployees), {"employee_id"}, "e", JoinKind.Inner),
+				    ExpandedEmployees = Table.ExpandTableColumn(MergedEmployees, "e", {"department_id", "location_id"}),
+				    Selected = Table.SelectColumns(ExpandedEmployees, {"employee_id", "month_end", "department_id", "location_id", "working_days", "absence_days", "leave_days"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"employee_id", type text}, {"month_end", type date}, {"department_id", Int64.Type}, {"location_id", Int64.Type}, {"working_days", Int64.Type}, {"absence_days", Int64.Type}, {"leave_days", Int64.Type}}, "en-US")
+				in
+				    Typed

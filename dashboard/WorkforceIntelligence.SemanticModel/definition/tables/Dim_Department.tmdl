@@ -1,0 +1,23 @@
+/// SYNTHETIC. Departments.
+table Dim_Department
+
+	column department_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: department_id
+
+	column department
+		dataType: string
+		summarizeBy: none
+		sourceColumn: department
+
+	partition Dim_Department = m
+		mode: import
+		source =
+				let
+				    Source = stgDepartments,
+				    Selected = Table.SelectColumns(Source, {"department_id", "department"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"department_id", Int64.Type}, {"department", type text}}, "en-US")
+				in
+				    Typed

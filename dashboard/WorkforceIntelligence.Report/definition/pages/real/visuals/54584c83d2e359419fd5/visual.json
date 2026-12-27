@@ -1,0 +1,105 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "54584c83d2e359419fd5",
+  "position": {
+    "x": 959,
+    "y": 460,
+    "z": 13,
+    "width": 305,
+    "height": 248,
+    "tabOrder": 13
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Real_Headcount"
+                    }
+                  },
+                  "Property": "service_band"
+                }
+              },
+              "queryRef": "Real_Headcount.service_band",
+              "nativeQueryRef": "service_band"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Real Headcount"
+                }
+              },
+              "queryRef": "_Measures.Real Headcount",
+              "nativeQueryRef": "Real Headcount"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Real Average Pay"
+                }
+              },
+              "queryRef": "_Measures.Real Average Pay",
+              "nativeQueryRef": "Real Average Pay"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Real_Headcount"
+                  }
+                },
+                "Property": "service_band"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Federal service and published pay'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

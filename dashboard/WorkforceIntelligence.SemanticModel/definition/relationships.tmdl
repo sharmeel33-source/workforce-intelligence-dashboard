@@ -1,0 +1,124 @@
+relationship Fact_Headcount_month_end_Dim_Date
+	fromColumn: Fact_Headcount.month_end
+	toColumn: Dim_Date.Date
+
+relationship Fact_Headcount_department_id_Dim_Department
+	fromColumn: Fact_Headcount.department_id
+	toColumn: Dim_Department.department_id
+
+relationship Fact_Headcount_location_id_Dim_Location
+	fromColumn: Fact_Headcount.location_id
+	toColumn: Dim_Location.location_id
+
+relationship Fact_Headcount_employee_id_Dim_Employee
+	fromColumn: Fact_Headcount.employee_id
+	toColumn: Dim_Employee.employee_id
+
+relationship Fact_Headcount_tenure_band_Dim_TenureBand
+	fromColumn: Fact_Headcount.tenure_band
+	toColumn: Dim_TenureBand.tenure_band
+
+relationship Fact_Exit_exit_date_Dim_Date
+	fromColumn: Fact_Exit.exit_date
+	toColumn: Dim_Date.Date
+
+relationship Fact_Exit_department_id_Dim_Department
+	fromColumn: Fact_Exit.department_id
+	toColumn: Dim_Department.department_id
+
+relationship Fact_Exit_location_id_Dim_Location
+	fromColumn: Fact_Exit.location_id
+	toColumn: Dim_Location.location_id
+
+relationship Fact_Exit_employee_id_Dim_Employee
+	fromColumn: Fact_Exit.employee_id
+	toColumn: Dim_Employee.employee_id
+
+relationship Fact_Exit_tenure_band_Dim_TenureBand
+	fromColumn: Fact_Exit.tenure_band
+	toColumn: Dim_TenureBand.tenure_band
+
+relationship Fact_Hire_hire_date_Dim_Date
+	fromColumn: Fact_Hire.hire_date
+	toColumn: Dim_Date.Date
+
+relationship Fact_Hire_department_id_Dim_Department
+	fromColumn: Fact_Hire.department_id
+	toColumn: Dim_Department.department_id
+
+relationship Fact_Hire_location_id_Dim_Location
+	fromColumn: Fact_Hire.location_id
+	toColumn: Dim_Location.location_id
+
+relationship Fact_Hire_employee_id_Dim_Employee
+	fromColumn: Fact_Hire.employee_id
+	toColumn: Dim_Employee.employee_id
+
+relationship Fact_Application_application_date_Dim_Date
+	fromColumn: Fact_Application.application_date
+	toColumn: Dim_Date.Date
+
+relationship Fact_Application_department_id_Dim_Department
+	fromColumn: Fact_Application.department_id
+	toColumn: Dim_Department.department_id
+
+relationship Fact_Attendance_month_end_Dim_Date
+	fromColumn: Fact_Attendance.month_end
+	toColumn: Dim_Date.Date
+
+relationship Fact_Attendance_department_id_Dim_Department
+	fromColumn: Fact_Attendance.department_id
+	toColumn: Dim_Department.department_id
+
+relationship Fact_Attendance_location_id_Dim_Location
+	fromColumn: Fact_Attendance.location_id
+	toColumn: Dim_Location.location_id
+
+relationship Fact_Attendance_employee_id_Dim_Employee
+	fromColumn: Fact_Attendance.employee_id
+	toColumn: Dim_Employee.employee_id
+
+relationship Fact_Performance_review_date_Dim_Date
+	fromColumn: Fact_Performance.review_date
+	toColumn: Dim_Date.Date
+
+relationship Fact_Performance_department_id_Dim_Department
+	fromColumn: Fact_Performance.department_id
+	toColumn: Dim_Department.department_id
+
+relationship Fact_Performance_location_id_Dim_Location
+	fromColumn: Fact_Performance.location_id
+	toColumn: Dim_Location.location_id
+
+relationship Fact_Performance_employee_id_Dim_Employee
+	fromColumn: Fact_Performance.employee_id
+	toColumn: Dim_Employee.employee_id
+
+relationship Fact_Salary_effective_date_Dim_Date
+	fromColumn: Fact_Salary.effective_date
+	toColumn: Dim_Date.Date
+
+relationship Fact_Salary_department_id_Dim_Department
+	fromColumn: Fact_Salary.department_id
+	toColumn: Dim_Department.department_id
+
+relationship Fact_Salary_employee_id_Dim_Employee
+	fromColumn: Fact_Salary.employee_id
+	toColumn: Dim_Employee.employee_id
+
+relationship Fact_Application_hire_date_Dim_Date
+	fromColumn: Fact_Application.hire_date
+	toColumn: Dim_Date.Date
+	isActive: false
+
+relationship Real_Headcount_month_Real_Month
+	fromColumn: Real_Headcount.month
+	toColumn: Real_Month.month
+
+relationship Real_Hire_month_Real_Month
+	fromColumn: Real_Hire.month
+	toColumn: Real_Month.month
+
+relationship Real_Separation_month_Real_Month
+	fromColumn: Real_Separation.month
+	toColumn: Real_Month.month

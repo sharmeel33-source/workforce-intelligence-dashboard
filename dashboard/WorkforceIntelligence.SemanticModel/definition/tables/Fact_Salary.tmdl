@@ -1,0 +1,45 @@
+/// SYNTHETIC. Starting salaries and April increments.
+table Fact_Salary
+
+	column employee_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: employee_id
+
+	column effective_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: effective_date
+
+	column department_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: department_id
+
+	column salary_band
+		dataType: string
+		summarizeBy: none
+		sourceColumn: salary_band
+
+	column annual_salary
+		dataType: double
+		summarizeBy: none
+		sourceColumn: annual_salary
+
+	column increment_pct
+		dataType: double
+		summarizeBy: none
+		sourceColumn: increment_pct
+
+	partition Fact_Salary = m
+		mode: import
+		source =
+				let
+				    Source = stgSalary,
+				    Selected = Table.SelectColumns(Source, {"employee_id", "effective_date", "department_id", "salary_band", "annual_salary", "increment_pct"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"employee_id", type text}, {"effective_date", type date}, {"department_id", Int64.Type}, {"salary_band", type text}, {"annual_salary", type number}, {"increment_pct", type number}}, "en-US")
+				in
+				    Typed

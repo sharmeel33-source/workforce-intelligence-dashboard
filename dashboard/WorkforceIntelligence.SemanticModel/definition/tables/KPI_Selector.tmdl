@@ -1,0 +1,23 @@
+/// Disconnected table that drives the KPI switch.
+table KPI_Selector
+
+	column KPI
+		dataType: string
+		summarizeBy: none
+		sourceColumn: KPI
+		sortByColumn: kpi_order
+
+	column kpi_order
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: kpi_order
+
+	partition KPI_Selector = m
+		mode: import
+		source =
+				let
+				    Source = #table({"KPI", "kpi_order"}, {{"Headcount", 1}, {"New Hires", 2}, {"Exits", 3}, {"Attrition Rate", 4}, {"Average Salary", 5}}),
+				    Selected = Table.SelectColumns(Source, {"KPI", "kpi_order"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"KPI", type text}, {"kpi_order", Int64.Type}}, "en-US")
+				in
+				    Typed

@@ -1,0 +1,74 @@
+/// SYNTHETIC. One row per employee.
+table Dim_Employee
+
+	column employee_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: employee_id
+
+	column age
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: age
+
+	column age_band
+		dataType: string
+		summarizeBy: none
+		sourceColumn: age_band
+		sortByColumn: age_order
+
+	column age_order
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: age_order
+
+	column gender
+		dataType: string
+		summarizeBy: none
+		sourceColumn: gender
+
+	column department
+		dataType: string
+		summarizeBy: none
+		sourceColumn: department
+
+	column location
+		dataType: string
+		summarizeBy: none
+		sourceColumn: location
+
+	column hire_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: hire_date
+
+	column exit_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: exit_date
+
+	column status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: status
+
+	column exit_reason
+		dataType: string
+		summarizeBy: none
+		sourceColumn: exit_reason
+
+	partition Dim_Employee = m
+		mode: import
+		source =
+				let
+				    Source = stgEmployees,
+				    AddedAgeBand = Table.AddColumn(Source, "age_band", each if [age] = null then "Unknown" else if [age] < 25 then "Under 25" else if [age] < 35 then "25-34" else if [age] < 45 then "35-44" else if [age] < 55 then "45-54" else "55+"),
+				    AddedAgeOrder = Table.AddColumn(AddedAgeBand, "age_order", each if [age] = null then 6 else if [age] < 25 then 1 else if [age] < 35 then 2 else if [age] < 45 then 3 else if [age] < 55 then 4 else 5),
+				    AddedStatus = Table.AddColumn(AddedAgeOrder, "status", each if [exit_date] = null then "Active" else "Left"),
+				    Selected = Table.SelectColumns(AddedStatus, {"employee_id", "age", "age_band", "age_order", "gender", "department", "location", "hire_date", "exit_date", "status", "exit_reason"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"employee_id", type text}, {"age", Int64.Type}, {"age_band", type text}, {"age_order", Int64.Type}, {"gender", type text}, {"department", type text}, {"location", type text}, {"hire_date", type date}, {"exit_date", type date}, {"status", type text}, {"exit_reason", type text}}, "en-US")
+				in
+				    Typed

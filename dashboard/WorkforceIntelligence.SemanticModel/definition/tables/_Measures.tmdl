@@ -1,0 +1,363 @@
+/// All measures, grouped in display folders.
+table _Measures
+
+	/// Employees at the last month-end of the period.
+	measure Headcount =
+			VAR LastMonth =
+			    CALCULATE(MAX(Fact_Headcount[month_end]),
+			        REMOVEFILTERS(Dim_Department), REMOVEFILTERS(Dim_Location),
+			        REMOVEFILTERS(Dim_Employee), REMOVEFILTERS(Dim_TenureBand))
+			RETURN
+			    CALCULATE(COUNTROWS(Fact_Headcount), Fact_Headcount[month_end] = LastMonth)
+		formatString: #,0
+		displayFolder: Workforce
+
+	/// Mean of month-end headcounts in the period.
+	measure 'Average Headcount' =
+			DIVIDE(
+			    COUNTROWS(Fact_Headcount),
+			    CALCULATE(DISTINCTCOUNT(Fact_Headcount[month_end]),
+			        REMOVEFILTERS(Dim_Department), REMOVEFILTERS(Dim_Location),
+			        REMOVEFILTERS(Dim_Employee), REMOVEFILTERS(Dim_TenureBand)))
+		formatString: #,0.0
+		displayFolder: Workforce
+
+	/// Employees hired in the period.
+	measure 'New Hires' = COUNTROWS(Fact_Hire)
+		formatString: #,0
+		displayFolder: Workforce
+
+	/// Mean salary at period end (USD).
+	measure 'Average Salary' =
+			VAR LastMonth =
+			    CALCULATE(MAX(Fact_Headcount[month_end]),
+			        REMOVEFILTERS(Dim_Department), REMOVEFILTERS(Dim_Location),
+			        REMOVEFILTERS(Dim_Employee), REMOVEFILTERS(Dim_TenureBand))
+			RETURN
+			    CALCULATE(AVERAGE(Fact_Headcount[annual_salary]), Fact_Headcount[month_end] = LastMonth)
+		formatString: #,0
+		displayFolder: Workforce
+
+	/// Annual salary bill at period end (USD).
+	measure 'Total Salary Cost' =
+			VAR LastMonth =
+			    CALCULATE(MAX(Fact_Headcount[month_end]),
+			        REMOVEFILTERS(Dim_Department), REMOVEFILTERS(Dim_Location),
+			        REMOVEFILTERS(Dim_Employee), REMOVEFILTERS(Dim_TenureBand))
+			RETURN
+			    SUMX(FILTER(Fact_Headcount, Fact_Headcount[month_end] = LastMonth), Fact_Headcount[annual_salary])
+		formatString: #,0
+		displayFolder: Workforce
+
+	/// Share of employees recorded as female.
+	measure 'Female %' = DIVIDE(CALCULATE([Headcount], Dim_Employee[gender] = "Female"), [Headcount])
+		formatString: 0.0%
+		displayFolder: Workforce
+
+	/// Mean age of employees at period end.
+	measure 'Average Age' =
+			VAR LastMonth =
+			    CALCULATE(MAX(Fact_Headcount[month_end]),
+			        REMOVEFILTERS(Dim_Department), REMOVEFILTERS(Dim_Location),
+			        REMOVEFILTERS(Dim_Employee), REMOVEFILTERS(Dim_TenureBand))
+			RETURN
+			    AVERAGEX(FILTER(Fact_Headcount, Fact_Headcount[month_end] = LastMonth), RELATED(Dim_Employee[age]))
+		formatString: #,0.0
+		displayFolder: Workforce
+
+	/// Mean length of service at period end.
+	measure 'Average Tenure Years' =
+			VAR LastMonth =
+			    CALCULATE(MAX(Fact_Headcount[month_end]),
+			        REMOVEFILTERS(Dim_Department), REMOVEFILTERS(Dim_Location),
+			        REMOVEFILTERS(Dim_Employee), REMOVEFILTERS(Dim_TenureBand))
+			RETURN
+			    AVERAGEX(FILTER(Fact_Headcount, Fact_Headcount[month_end] = LastMonth), Fact_Headcount[tenure_years])
+		formatString: #,0.0
+		displayFolder: Workforce
+
+	/// Mean April pay rise.
+	measure 'Average Increment %' = DIVIDE(CALCULATE(AVERAGE(Fact_Salary[increment_pct]), Fact_Salary[increment_pct] > 0), 100)
+		formatString: 0.0%
+		displayFolder: Workforce
+
+	/// Employees who left in the period.
+	measure Exits = COUNTROWS(Fact_Exit)
+		formatString: #,0
+		displayFolder: Attrition
+
+	/// Resignations and retirements.
+	measure 'Voluntary Exits' = CALCULATE([Exits], Fact_Exit[exit_type] = "Voluntary")
+		formatString: #,0
+		displayFolder: Attrition
+
+	/// Exits divided by average headcount for the selected period (not annualised).
+	measure 'Attrition Rate' = DIVIDE([Exits], [Average Headcount])
+		formatString: 0.0%
+		displayFolder: Attrition
+
+	/// Voluntary exits / average headcount.
+	measure 'Voluntary Attrition Rate' = DIVIDE([Voluntary Exits], [Average Headcount])
+		formatString: 0.0%
+		displayFolder: Attrition
+
+	/// Attrition over the 12 months ending on the last selected date.
+	measure 'Attrition Rate 12M' =
+			VAR PeriodEnd = MAX(Dim_Date[Date])
+			RETURN
+			    CALCULATE([Attrition Rate], DATESINPERIOD(Dim_Date[Date], PeriodEnd, -12, MONTH))
+		formatString: 0.0%
+		displayFolder: Attrition
+
+	/// Attrition ignoring the department filter.
+	measure 'Company Attrition Rate' = CALCULATE([Attrition Rate], REMOVEFILTERS(Dim_Department))
+		formatString: 0.0%
+		displayFolder: Attrition
+
+	/// Gap to the company rate.
+	measure 'Attrition vs Company' = [Attrition Rate] - [Company Attrition Rate]
+		formatString: 0.0%
+		displayFolder: Attrition
+
+	/// 1 = department with the highest attrition.
+	measure 'Attrition Rank' =
+			IF(HASONEVALUE(Dim_Department[department]),
+			    RANKX(ALL(Dim_Department[department]), [Attrition Rate], , DESC))
+		formatString: #,0
+		displayFolder: Attrition
+
+	/// Each reason's share of exits.
+	measure 'Share of Exits by Reason' = DIVIDE([Exits], CALCULATE([Exits], ALL(Fact_Exit[exit_reason])))
+		formatString: 0.0%
+		displayFolder: Attrition
+
+	/// Left within one year of joining.
+	measure 'Early Leavers' = COUNTROWS(CALCULATETABLE(Fact_Exit, Fact_Exit[tenure_years] < 1))
+		formatString: #,0
+		displayFolder: Attrition
+
+	/// Headcount a year earlier.
+	measure 'Headcount PY' = CALCULATE([Headcount], SAMEPERIODLASTYEAR(Dim_Date[Date]))
+		formatString: #,0
+		displayFolder: Time comparison
+
+	/// Headcount growth year on year.
+	measure 'Headcount YoY %' = DIVIDE([Headcount] - [Headcount PY], [Headcount PY])
+		formatString: 0.0%
+		displayFolder: Time comparison
+
+	/// Hires in the same period last year.
+	measure 'New Hires PY' = CALCULATE([New Hires], SAMEPERIODLASTYEAR(Dim_Date[Date]))
+		formatString: #,0
+		displayFolder: Time comparison
+
+	/// Exits in the same period last year.
+	measure 'Exits PY' = CALCULATE([Exits], SAMEPERIODLASTYEAR(Dim_Date[Date]))
+		formatString: #,0
+		displayFolder: Time comparison
+
+	/// Exits in the previous month.
+	measure 'Exits PM' = CALCULATE([Exits], DATEADD(Dim_Date[Date], -1, MONTH))
+		formatString: #,0
+		displayFolder: Time comparison
+
+	/// Change from the previous month.
+	measure 'Exits MoM Change' = IF(NOT ISBLANK([Exits PM]), [Exits] - [Exits PM])
+		formatString: #,0
+		displayFolder: Time comparison
+
+	/// Running total within the year.
+	measure 'Exits YTD' = CALCULATE([Exits], DATESYTD(Dim_Date[Date]))
+		formatString: #,0
+		displayFolder: Time comparison
+
+	/// Running total since the first month.
+	measure 'Exits Running Total' =
+			VAR PeriodEnd = MAX(Dim_Date[Date])
+			RETURN
+			    CALCULATE([Exits], FILTER(ALL(Dim_Date), Dim_Date[Date] <= PeriodEnd))
+		formatString: #,0
+		displayFolder: Time comparison
+
+	/// KPI chosen in the slicer.
+	measure 'Selected KPI' =
+			SWITCH(SELECTEDVALUE(KPI_Selector[KPI], "Headcount"),
+			    "Headcount", [Headcount],
+			    "New Hires", [New Hires],
+			    "Exits", [Exits],
+			    "Attrition Rate", [Attrition Rate],
+			    "Average Salary", [Average Salary])
+		formatString: #,0.0
+		displayFolder: Workforce
+
+	/// Chart caption.
+	measure 'Selected KPI Title' = SELECTEDVALUE(KPI_Selector[KPI], "Headcount") & " by department"
+		displayFolder: Workforce
+
+	/// Applications received in the period.
+	measure Applications = COUNTROWS(Fact_Application)
+		formatString: #,0
+		displayFolder: Recruitment
+
+	/// Applications that reached interview.
+	measure Interviews = CALCULATE([Applications], NOT ISBLANK(Fact_Application[interview_date]))
+		formatString: #,0
+		displayFolder: Recruitment
+
+	/// Applications that got an offer.
+	measure Offers = CALCULATE([Applications], NOT ISBLANK(Fact_Application[offer_date]))
+		formatString: #,0
+		displayFolder: Recruitment
+
+	/// Applications from the period that ended in a hire.
+	measure 'Hired Applicants' = CALCULATE([Applications], NOT ISBLANK(Fact_Application[hire_date]))
+		formatString: #,0
+		displayFolder: Recruitment
+
+	/// Hires per interview.
+	measure 'Interview to Hire %' = DIVIDE([Hired Applicants], [Interviews])
+		formatString: 0.0%
+		displayFolder: Recruitment
+
+	/// Application to start date.
+	measure 'Avg Days to Hire' =
+			AVERAGEX(
+			    FILTER(Fact_Application, NOT ISBLANK(Fact_Application[hire_date])),
+			    Fact_Application[days_to_hire])
+		formatString: #,0.0
+		displayFolder: Recruitment
+
+	/// Hired applicants placed by start date.
+	measure 'Hires by Start Date' = CALCULATE([Hired Applicants], USERELATIONSHIP(Fact_Application[hire_date], Dim_Date[Date]))
+		formatString: #,0
+		displayFolder: Recruitment
+
+	/// Mean review rating (1-5).
+	measure 'Average Rating' = AVERAGE(Fact_Performance[rating])
+		formatString: #,0.0
+		displayFolder: Performance
+
+	/// Mean share of target met.
+	measure 'Avg Target Achievement %' = DIVIDE(AVERAGE(Fact_Performance[target_achievement_pct]), 100)
+		formatString: 0.0%
+		displayFolder: Performance
+
+	/// Training hours per review.
+	measure 'Avg Training Hours' = AVERAGE(Fact_Performance[training_hours])
+		formatString: #,0.0
+		displayFolder: Performance
+
+	/// Share of rated reviews at 4 or 5.
+	measure 'High Performer %' =
+			DIVIDE(
+			    CALCULATE(COUNTROWS(Fact_Performance), Fact_Performance[rating] >= 4),
+			    CALCULATE(COUNTROWS(Fact_Performance), NOT ISBLANK(Fact_Performance[rating])))
+		formatString: 0.0%
+		displayFolder: Performance
+
+	/// Number of reviews.
+	measure Reviews = COUNTROWS(Fact_Performance)
+		formatString: #,0
+		displayFolder: Performance
+
+	/// People with at least one review.
+	measure 'Employees Reviewed' = DISTINCTCOUNT(Fact_Performance[employee_id])
+		formatString: #,0
+		displayFolder: Performance
+
+	/// Absence days / working days, ignoring records with no usable absence figure.
+	measure 'Absence Rate' =
+			DIVIDE(
+			    SUM(Fact_Attendance[absence_days]),
+			    CALCULATE(SUM(Fact_Attendance[working_days]), NOT ISBLANK(Fact_Attendance[absence_days])))
+		formatString: 0.0%
+		displayFolder: Performance
+
+	/// Leave days taken.
+	measure 'Leave Days' = SUM(Fact_Attendance[leave_days])
+		formatString: #,0
+		displayFolder: Performance
+
+	/// REAL. Employees in the latest selected snapshot.
+	measure 'Real Headcount' =
+			VAR LastMonth = MAX(Real_Month[month])
+			RETURN
+			    CALCULATE(COUNTROWS(Real_Headcount), Real_Month[month] = LastMonth)
+		formatString: #,0
+		displayFolder: Real OPM
+
+	/// REAL. Mean monthly headcount from Jan 2025.
+	measure 'Real Average Headcount' =
+			AVERAGEX(
+			    FILTER(VALUES(Real_Month[month]), Real_Month[month] >= 202501),
+			    CALCULATE(COUNTROWS(Real_Headcount)))
+		formatString: #,0.0
+		displayFolder: Real OPM
+
+	/// REAL. Hires and transfers in.
+	measure 'Real Hires' = COUNTROWS(Real_Hire)
+		formatString: #,0
+		displayFolder: Real OPM
+
+	/// REAL. All separations.
+	measure 'Real Separations' = COUNTROWS(Real_Separation)
+		formatString: #,0
+		displayFolder: Real OPM
+
+	/// REAL. Separations flagged as deferred resignation.
+	measure 'Real Deferred Resignations' = CALCULATE([Real Separations], Real_Separation[exit_group] = "Deferred resignation")
+		formatString: #,0
+		displayFolder: Real OPM
+
+	/// REAL. All other separations.
+	measure 'Real Other Separations' = CALCULATE([Real Separations], Real_Separation[exit_group] = "Other separation")
+		formatString: #,0
+		displayFolder: Real OPM
+
+	/// REAL. Separations / average headcount for the selected months.
+	measure 'Real Separation Rate' = DIVIDE([Real Separations], [Real Average Headcount])
+		formatString: 0.0%
+		displayFolder: Real OPM
+
+	/// REAL. Rate without deferred resignations.
+	measure 'Real Rate Excl Deferred' = DIVIDE([Real Other Separations], [Real Average Headcount])
+		formatString: 0.0%
+		displayFolder: Real OPM
+
+	/// REAL. Mean published basic pay; redacted values are excluded.
+	measure 'Real Average Pay' =
+			VAR LastMonth = MAX(Real_Month[month])
+			RETURN
+			    CALCULATE(AVERAGE(Real_Headcount[pay]), Real_Month[month] = LastMonth)
+		formatString: #,0
+		displayFolder: Real OPM
+
+	/// REAL. Share of employees whose pay is redacted.
+	measure 'Real Pay Not Published %' =
+			VAR LastMonth = MAX(Real_Month[month])
+			VAR Staff = CALCULATETABLE(Real_Headcount, Real_Month[month] = LastMonth)
+			RETURN
+			    DIVIDE(COUNTROWS(FILTER(Staff, ISBLANK(Real_Headcount[pay]))), COUNTROWS(Staff))
+		formatString: 0.0%
+		displayFolder: Real OPM
+
+	/// REAL. Mean years of federal service.
+	measure 'Real Average Service Years' =
+			VAR LastMonth = MAX(Real_Month[month])
+			RETURN
+			    CALCULATE(AVERAGE(Real_Headcount[service_years]), Real_Month[month] = LastMonth)
+		formatString: #,0.0
+		displayFolder: Real OPM
+
+	column placeholder
+		dataType: string
+		summarizeBy: none
+		sourceColumn: placeholder
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [placeholder = text], {})
+				in
+				    Source

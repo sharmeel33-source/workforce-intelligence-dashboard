@@ -1,0 +1,96 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "e1415b052f4d5c39a373",
+  "position": {
+    "x": 647,
+    "y": 460,
+    "z": 12,
+    "width": 300,
+    "height": 248,
+    "tabOrder": 12
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Real_Headcount"
+                    }
+                  },
+                  "Property": "age_bracket"
+                }
+              },
+              "queryRef": "Real_Headcount.age_bracket",
+              "nativeQueryRef": "age_bracket",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Real Headcount"
+                }
+              },
+              "queryRef": "_Measures.Real Headcount",
+              "nativeQueryRef": "Real Headcount"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Real_Headcount"
+                  }
+                },
+                "Property": "age_bracket"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Age (latest month)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

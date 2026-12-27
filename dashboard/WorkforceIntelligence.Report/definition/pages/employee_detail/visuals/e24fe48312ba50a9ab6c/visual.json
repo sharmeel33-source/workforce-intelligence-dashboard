@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "e24fe48312ba50a9ab6c",
+  "position": {
+    "x": 647,
+    "y": 232,
+    "z": 4,
+    "width": 617,
+    "height": 476,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Performance"
+                    }
+                  },
+                  "Property": "review_date"
+                }
+              },
+              "queryRef": "Fact_Performance.review_date",
+              "nativeQueryRef": "review_date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Performance"
+                    }
+                  },
+                  "Property": "rating"
+                }
+              },
+              "queryRef": "Fact_Performance.rating",
+              "nativeQueryRef": "rating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Performance"
+                    }
+                  },
+                  "Property": "target_achievement_pct"
+                }
+              },
+              "queryRef": "Fact_Performance.target_achievement_pct",
+              "nativeQueryRef": "target_achievement_pct"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Performance"
+                    }
+                  },
+                  "Property": "training_hours"
+                }
+              },
+              "queryRef": "Fact_Performance.training_hours",
+              "nativeQueryRef": "training_hours"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Reviews'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

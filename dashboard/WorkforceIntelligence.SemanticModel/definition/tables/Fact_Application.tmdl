@@ -1,0 +1,66 @@
+/// SYNTHETIC. One row per job application.
+table Fact_Application
+
+	column application_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: application_id
+
+	column department_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: department_id
+
+	column source
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source
+
+	column application_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: application_date
+
+	column interview_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: interview_date
+
+	column offer_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: offer_date
+
+	column hire_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: hire_date
+
+	column days_to_hire
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: days_to_hire
+
+	partition Fact_Application = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("raw\synthetic\recruitment.csv"),
+				    RemovedDuplicateRows = Table.Distinct(Source),
+				    SourceNames = [linkedin = "LinkedIn", referral = "Referral", #"job board" = "Job Board", #"career site" = "Career Site", agency = "Agency", campus = "Campus"],
+				    StandardisedSource = Table.TransformColumns(RemovedDuplicateRows, {{"source", each Record.FieldOrDefault(SourceNames, Text.Lower(Text.Trim(_)), "Other"), type text}}),
+				    ParsedDates = Table.TransformColumns(StandardisedSource, {{"application_date", fnParseDate, type date}, {"interview_date", fnParseDate, type date}, {"offer_date", fnParseDate, type date}, {"hire_date", fnParseDate, type date}}),
+				    AddedMatchKey = Table.AddColumn(ParsedDates, "match_key", each Text.Lower(Text.Trim([department])), type text),
+				    MergedDepartment = Table.NestedJoin(AddedMatchKey, {"match_key"}, Table.Buffer(stgDepartments), {"match_key"}, "d", JoinKind.Inner),
+				    ExpandedDepartment = Table.ExpandTableColumn(MergedDepartment, "d", {"department_id"}),
+				    AddedDaysToHire = Table.AddColumn(ExpandedDepartment, "days_to_hire", each if [hire_date] = null then null else Duration.Days([hire_date] - [application_date]), Int64.Type),
+				    Selected = Table.SelectColumns(AddedDaysToHire, {"application_id", "department_id", "source", "application_date", "interview_date", "offer_date", "hire_date", "days_to_hire"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"application_id", type text}, {"department_id", Int64.Type}, {"source", type text}, {"application_date", type date}, {"interview_date", type date}, {"offer_date", type date}, {"hire_date", type date}, {"days_to_hire", Int64.Type}}, "en-US")
+				in
+				    Typed

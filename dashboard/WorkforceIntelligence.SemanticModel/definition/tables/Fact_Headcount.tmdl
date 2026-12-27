@@ -1,0 +1,60 @@
+/// SYNTHETIC. Month-end snapshot: one row per employee per month employed.
+table Fact_Headcount
+
+	column month_end
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: month_end
+
+	column employee_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: employee_id
+
+	column department_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: department_id
+
+	column location_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: location_id
+
+	column annual_salary
+		dataType: double
+		summarizeBy: none
+		sourceColumn: annual_salary
+
+	column tenure_years
+		dataType: double
+		summarizeBy: none
+		sourceColumn: tenure_years
+
+	column tenure_band
+		dataType: string
+		summarizeBy: none
+		sourceColumn: tenure_band
+
+	partition Fact_Headcount = m
+		mode: import
+		source =
+				let
+				    MonthEnds = List.Buffer(List.Select(List.Transform({0 .. 12 * (Date.Year(EndDate) - Date.Year(StartDate)) + Date.Month(EndDate) - Date.Month(StartDate)}, each Date.EndOfMonth(Date.AddMonths(StartDate, _))), each _ <= EndDate)),
+				    Employees = Table.SelectColumns(stgEmployees, {"employee_id", "department_id", "location_id", "hire_date", "exit_date"}),
+				    AddedMonths = Table.AddColumn(Employees, "month_end", (e) => List.Select(MonthEnds, each _ >= e[hire_date] and (e[exit_date] = null or e[exit_date] > _))),
+				    ExpandedMonths = Table.ExpandListColumn(AddedMonths, "month_end"),
+				    RemovedNoMonth = Table.SelectRows(ExpandedMonths, each [month_end] <> null),
+				    AddedPayYear = Table.AddColumn(RemovedNoMonth, "pay_year", each Date.Year([month_end]) - (if Date.Month([month_end]) < 4 then 1 else 0), Int64.Type),
+				    MergedSalary = Table.NestedJoin(AddedPayYear, {"employee_id", "pay_year"}, Table.Buffer(stgSalary), {"employee_id", "pay_year"}, "s", JoinKind.Inner),
+				    ExpandedSalary = Table.ExpandTableColumn(MergedSalary, "s", {"annual_salary"}),
+				    AddedTenure = Table.AddColumn(ExpandedSalary, "tenure_years", each Duration.Days([month_end] - [hire_date]) / 365.25, type number),
+				    AddedTenureBand = Table.AddColumn(AddedTenure, "tenure_band", each fnTenureBand([tenure_years]), type text),
+				    Selected = Table.SelectColumns(AddedTenureBand, {"month_end", "employee_id", "department_id", "location_id", "annual_salary", "tenure_years", "tenure_band"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"month_end", type date}, {"employee_id", type text}, {"department_id", Int64.Type}, {"location_id", Int64.Type}, {"annual_salary", type number}, {"tenure_years", type number}, {"tenure_band", type text}}, "en-US")
+				in
+				    Typed

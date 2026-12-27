@@ -1,0 +1,56 @@
+/// SYNTHETIC. Annual performance reviews.
+table Fact_Performance
+
+	column employee_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: employee_id
+
+	column review_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: review_date
+
+	column department_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: department_id
+
+	column location_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: location_id
+
+	column rating
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: rating
+
+	column target_achievement_pct
+		dataType: double
+		summarizeBy: none
+		sourceColumn: target_achievement_pct
+
+	column training_hours
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: training_hours
+
+	partition Fact_Performance = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadExcel("raw\synthetic\performance.xlsx", "performance"),
+				    RemovedDuplicateRows = Table.Distinct(Source),
+				    ParsedDate = Table.TransformColumns(RemovedDuplicateRows, {{"review_date", fnParseDate, type date}}),
+				    Numbers = Table.TransformColumns(ParsedDate, {{"rating", each Number.FromText(_, "en-US")}, {"target_achievement_pct", each Number.FromText(_, "en-US")}, {"training_hours", each Number.FromText(_, "en-US")}}),
+				    MergedEmployees = Table.NestedJoin(Numbers, {"employee_id"}, Table.Buffer(stgEmployees), {"employee_id"}, "e", JoinKind.Inner),
+				    ExpandedEmployees = Table.ExpandTableColumn(MergedEmployees, "e", {"department_id", "location_id"}),
+				    Selected = Table.SelectColumns(ExpandedEmployees, {"employee_id", "review_date", "department_id", "location_id", "rating", "target_achievement_pct", "training_hours"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"employee_id", type text}, {"review_date", type date}, {"department_id", Int64.Type}, {"location_id", Int64.Type}, {"rating", Int64.Type}, {"target_achievement_pct", type number}, {"training_hours", Int64.Type}}, "en-US")
+				in
+				    Typed

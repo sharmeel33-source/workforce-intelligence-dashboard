@@ -1,0 +1,32 @@
+/// REAL OPM. Snapshot months (Dec 2024 is the opening balance).
+table Real_Month
+
+	column month
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: month
+
+	column month_label
+		dataType: string
+		summarizeBy: none
+		sourceColumn: month_label
+
+	column year
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: year
+
+	partition Real_Month = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("processed\real\opm_sba_employment.csv.gz"),
+				    Months = Table.Distinct(Table.SelectColumns(Source, {"snapshot_yyyymm"})),
+				    Renamed = Table.RenameColumns(Months, {{"snapshot_yyyymm", "month"}}),
+				    AddedLabel = Table.AddColumn(Renamed, "month_label", each Text.Start([month], 4) & "-" & Text.End([month], 2)),
+				    AddedYear = Table.AddColumn(AddedLabel, "year", each Text.Start([month], 4)),
+				    Sorted = Table.Sort(AddedYear, {{"month", Order.Ascending}}),
+				    Selected = Table.SelectColumns(Sorted, {"month", "month_label", "year"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"month", Int64.Type}, {"month_label", type text}, {"year", Int64.Type}}, "en-US")
+				in
+				    Typed

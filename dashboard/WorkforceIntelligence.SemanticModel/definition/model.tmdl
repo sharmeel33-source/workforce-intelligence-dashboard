@@ -1,0 +1,27 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		fastCombine
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table Dim_Date
+ref table Dim_Department
+ref table Dim_Location
+ref table Dim_TenureBand
+ref table Dim_Employee
+ref table Fact_Headcount
+ref table Fact_Exit
+ref table Fact_Hire
+ref table Fact_Application
+ref table Fact_Attendance
+ref table Fact_Performance
+ref table Fact_Salary
+ref table KPI_Selector
+ref table Real_Month
+ref table Real_Headcount
+ref table Real_Hire
+ref table Real_Separation
+ref table _Measures

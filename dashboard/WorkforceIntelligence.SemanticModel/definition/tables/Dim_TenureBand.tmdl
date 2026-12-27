@@ -1,0 +1,23 @@
+/// SYNTHETIC. Length-of-service bands.
+table Dim_TenureBand
+
+	column tenure_band
+		dataType: string
+		summarizeBy: none
+		sourceColumn: tenure_band
+		sortByColumn: band_order
+
+	column band_order
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: band_order
+
+	partition Dim_TenureBand = m
+		mode: import
+		source =
+				let
+				    Source = #table({"tenure_band", "band_order"}, {{"0-1 years", 1}, {"1-3 years", 2}, {"3-5 years", 3}, {"5-10 years", 4}, {"10+ years", 5}}),
+				    Selected = Table.SelectColumns(Source, {"tenure_band", "band_order"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"tenure_band", type text}, {"band_order", Int64.Type}}, "en-US")
+				in
+				    Typed

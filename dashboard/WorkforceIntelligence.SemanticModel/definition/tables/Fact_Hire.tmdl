@@ -1,0 +1,36 @@
+/// SYNTHETIC. One row per hire since the start date.
+table Fact_Hire
+
+	column employee_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: employee_id
+
+	column hire_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: hire_date
+
+	column department_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: department_id
+
+	column location_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: location_id
+
+	partition Fact_Hire = m
+		mode: import
+		source =
+				let
+				    Hires = Table.SelectRows(stgEmployees, each [hire_date] >= StartDate and [hire_date] <= EndDate),
+				    Selected = Table.SelectColumns(Hires, {"employee_id", "hire_date", "department_id", "location_id"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"employee_id", type text}, {"hire_date", type date}, {"department_id", Int64.Type}, {"location_id", Int64.Type}}, "en-US")
+				in
+				    Typed

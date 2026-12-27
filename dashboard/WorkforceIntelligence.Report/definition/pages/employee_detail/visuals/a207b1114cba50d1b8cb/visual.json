@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "a207b1114cba50d1b8cb",
+  "position": {
+    "x": 16,
+    "y": 232,
+    "z": 3,
+    "width": 617,
+    "height": 476,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Salary"
+                    }
+                  },
+                  "Property": "effective_date"
+                }
+              },
+              "queryRef": "Fact_Salary.effective_date",
+              "nativeQueryRef": "effective_date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Salary"
+                    }
+                  },
+                  "Property": "salary_band"
+                }
+              },
+              "queryRef": "Fact_Salary.salary_band",
+              "nativeQueryRef": "salary_band"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Salary"
+                    }
+                  },
+                  "Property": "annual_salary"
+                }
+              },
+              "queryRef": "Fact_Salary.annual_salary",
+              "nativeQueryRef": "annual_salary"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Salary"
+                    }
+                  },
+                  "Property": "increment_pct"
+                }
+              },
+              "queryRef": "Fact_Salary.increment_pct",
+              "nativeQueryRef": "increment_pct"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Salary history'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

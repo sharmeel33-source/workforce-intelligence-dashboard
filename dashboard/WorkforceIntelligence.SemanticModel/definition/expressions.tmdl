@@ -1,0 +1,104 @@
+expression DataFolder = "C:\workforce-intelligence-dashboard\data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+
+expression StartDate = #date(2023, 1, 1) meta [IsParameterQuery=true, Type="Date", IsParameterQueryRequired=true]
+
+expression EndDate = #date(2026, 11, 30) meta [IsParameterQuery=true, Type="Date", IsParameterQueryRequired=true]
+
+expression fnLoadCsv =
+		(relativePath as text) as table =>
+		let
+		    File = File.Contents(DataFolder & "\" & relativePath),
+		    Unzipped = if Text.EndsWith(relativePath, ".gz") then Binary.Decompress(File, Compression.GZip) else File,
+		    Parsed = Csv.Document(Unzipped, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+		    PromotedHeaders = Table.PromoteHeaders(Parsed, [PromoteAllScalars = true])
+		in
+		    PromotedHeaders
+
+expression fnLoadExcel =
+		(relativePath as text, sheetName as text) as table =>
+		let
+		    Workbook = Excel.Workbook(File.Contents(DataFolder & "\" & relativePath), null, true),
+		    Sheet = Workbook{[Item = sheetName, Kind = "Sheet"]}[Data],
+		    PromotedHeaders = Table.PromoteHeaders(Sheet, [PromoteAllScalars = true]),
+		    AsText = Table.TransformColumns(PromotedHeaders, {}, each if _ = null then "" else Text.From(_, "en-US"))
+		in
+		    AsText
+
+expression fnParseDate =
+		(value as nullable text) as nullable date =>
+		let
+		    s = Text.Trim(if value = null then "" else value),
+		    Parts = if Text.Length(s) <> 10 then null
+		        else if Text.At(s, 4) = "-" then {Text.Range(s, 0, 4), Text.Range(s, 5, 2), Text.Range(s, 8, 2)}
+		        else if Text.At(s, 2) = "/" then {Text.Range(s, 6, 4), Text.Range(s, 3, 2), Text.Range(s, 0, 2)}
+		        else null,
+		    Result = if Parts = null then null
+		        else try #date(Number.From(Parts{0}), Number.From(Parts{1}), Number.From(Parts{2})) otherwise null
+		in
+		    Result
+
+expression fnTenureBand =
+		(years as number) as text =>
+		    if years < 1 then "0-1 years"
+		    else if years < 3 then "1-3 years"
+		    else if years < 5 then "3-5 years"
+		    else if years < 10 then "5-10 years"
+		    else "10+ years"
+
+expression stgDepartments =
+		let
+		    Source = fnLoadCsv("raw\synthetic\departments.csv"),
+		    Typed = Table.TransformColumnTypes(Source, {{"department_id", Int64.Type}, {"department", type text}}, "en-US"),
+		    AddedMatchKey = Table.AddColumn(Typed, "match_key", each Text.Lower(Text.Trim([department])), type text)
+		in
+		    AddedMatchKey
+
+expression stgLocations =
+		let
+		    Source = fnLoadCsv("raw\synthetic\locations.csv"),
+		    Typed = Table.TransformColumnTypes(Source, {{"location_id", Int64.Type}, {"location", type text}, {"country", type text}, {"region", type text}}, "en-US")
+		in
+		    Typed
+
+expression stgExits =
+		let
+		    Source = fnLoadCsv("raw\synthetic\attrition.csv"),
+		    RemovedDuplicateRows = Table.Distinct(Source),
+		    ParsedExitDate = Table.TransformColumns(RemovedDuplicateRows, {{"exit_date", fnParseDate, type date}, {"resignation_date", fnParseDate, type date}})
+		in
+		    ParsedExitDate
+
+expression stgEmployees =
+		let
+		    Source = fnLoadCsv("raw\synthetic\employees.csv"),
+		    RemovedDuplicateRows = Table.Distinct(Source),
+		    OneRowPerEmployee = Table.Distinct(RemovedDuplicateRows, {"employee_id"}),
+		    ParsedHireDate = Table.TransformColumns(OneRowPerEmployee, {{"hire_date", fnParseDate, type date}}),
+		    RemovedUnusableHireDate = Table.SelectRows(ParsedHireDate, each [hire_date] <> null),
+		    FilledGender = Table.TransformColumns(RemovedUnusableHireDate, {{"gender", each if Text.Trim(_) = "" then "Not recorded" else Text.Trim(_), type text}}),
+		    FilledLocation = Table.TransformColumns(FilledGender, {{"location", each if Text.Trim(_) = "" then "Unknown" else Text.Trim(_), type text}}),
+		    ValidatedAge = Table.TransformColumns(FilledLocation, {{"age", each let a = try Number.FromText(_, "en-US") otherwise null in if a <> null and a >= 16 and a <= 75 then Int64.From(a) else null, Int64.Type}}),
+		    AddedMatchKey = Table.AddColumn(ValidatedAge, "match_key", each Text.Lower(Text.Trim([department])), type text),
+		    RemovedRawDepartment = Table.RemoveColumns(AddedMatchKey, {"department"}),
+		    MergedDepartment = Table.NestedJoin(RemovedRawDepartment, {"match_key"}, Table.Buffer(stgDepartments), {"match_key"}, "d", JoinKind.Inner),
+		    ExpandedDepartment = Table.ExpandTableColumn(MergedDepartment, "d", {"department_id", "department"}),
+		    MergedLocation = Table.NestedJoin(ExpandedDepartment, {"location"}, Table.Buffer(stgLocations), {"location"}, "l", JoinKind.Inner),
+		    ExpandedLocation = Table.ExpandTableColumn(MergedLocation, "l", {"location_id"}),
+		    MergedExits = Table.NestedJoin(ExpandedLocation, {"employee_id"}, Table.Buffer(stgExits), {"employee_id"}, "x", JoinKind.LeftOuter),
+		    ExpandedExits = Table.ExpandTableColumn(MergedExits, "x", {"exit_date", "resignation_date", "exit_reason", "exit_type"}),
+		    Buffered = Table.Buffer(ExpandedExits)
+		in
+		    Buffered
+
+expression stgSalary =
+		let
+		    Source = fnLoadExcel("raw\synthetic\salary.xlsx", "salary"),
+		    RemovedDuplicateRows = Table.Distinct(Source),
+		    Typed = Table.TransformColumnTypes(RemovedDuplicateRows, {{"annual_salary", type number}, {"increment_pct", type number}}, "en-US"),
+		    ParsedDate = Table.TransformColumns(Typed, {{"effective_date", fnParseDate, type date}}),
+		    AddedPayYear = Table.AddColumn(ParsedDate, "pay_year", each Date.Year([effective_date]) - (if Date.Month([effective_date]) < 4 then 1 else 0), Int64.Type),
+		    MergedEmployees = Table.NestedJoin(AddedPayYear, {"employee_id"}, Table.Buffer(stgEmployees), {"employee_id"}, "e", JoinKind.Inner),
+		    ExpandedEmployees = Table.ExpandTableColumn(MergedEmployees, "e", {"department_id"}),
+		    Buffered = Table.Buffer(ExpandedEmployees)
+		in
+		    Buffered

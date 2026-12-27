@@ -1,0 +1,33 @@
+/// SYNTHETIC. Office locations.
+table Dim_Location
+
+	column location_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: location_id
+
+	column location
+		dataType: string
+		summarizeBy: none
+		sourceColumn: location
+
+	column country
+		dataType: string
+		summarizeBy: none
+		sourceColumn: country
+
+	column region
+		dataType: string
+		summarizeBy: none
+		sourceColumn: region
+
+	partition Dim_Location = m
+		mode: import
+		source =
+				let
+				    Source = stgLocations,
+				    Selected = Table.SelectColumns(Source, {"location_id", "location", "country", "region"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"location_id", Int64.Type}, {"location", type text}, {"country", type text}, {"region", type text}}, "en-US")
+				in
+				    Typed
